@@ -1,0 +1,9 @@
+﻿.env
+*.pyc
+__pycache__/
+logs/*.log
+logs/*.json
+qdrant_storage/
+finetuned_model/
+data/documents/*.pdf
+.pytest_cache/
