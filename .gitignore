@@ -7,3 +7,4 @@ qdrant_storage/
 finetuned_model/
 data/documents/*.pdf
 .pytest_cache/
+venv/
