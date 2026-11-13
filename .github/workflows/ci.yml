@@ -21,7 +21,7 @@ jobs:
       build_images: ${{ steps.changes.outputs.build_images }}
     env:
       GROQ_API_KEY: ci-placeholder-not-a-real-key
-      DB_PATH: ${{ runner.temp }}/veritasrag-ci.db
+      DB_PATH: ${{ github.workspace }}/data/veritasrag-ci.db
       LANGSMITH_TRACING: "false"
       LANGSMITH_TRACING_V2: "false"
       LANGCHAIN_TRACING: "false"
