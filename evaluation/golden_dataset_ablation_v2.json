@@ -1,0 +1,1714 @@
+[
+  {
+    "id": "q_001",
+    "parent_id": null,
+    "question": "What is the age prescribed for retirement on superannuation for faculty members at IIMA?",
+    "ground_truth": "The age prescribed for retirement on superannuation is 65 years for faculty members at IIMA.",
+    "required_facts": [
+      "Faculty retirement age is 65 years"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 175,
+        "section": "Retirement",
+        "clause": "1.a",
+        "text": "The age prescribed for retirement on superannuation is 65 years for faculty members and 60 years for other employees of the Institute."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "easy",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": "CG1",
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_002",
+    "parent_id": "q_001",
+    "question": "What about non-faculty employees?",
+    "ground_truth": "The age prescribed for retirement on superannuation is 60 years for non-faculty employees (other employees) at IIMA.",
+    "required_facts": [
+      "Non-faculty retirement age is 60 years"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 175,
+        "section": "Retirement",
+        "clause": "1.a",
+        "text": "The age prescribed for retirement on superannuation is 65 years for faculty members and 60 years for other employees of the Institute."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "easy",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": "CG1",
+    "turn_order": 2,
+    "expected_standalone_question": "What is the retirement age for non-faculty employees at IIMA?"
+  },
+  {
+    "id": "q_003",
+    "parent_id": null,
+    "question": "How many days of Casual Leave are admissible per calendar year, and what is the maximum that can be taken at one time?",
+    "ground_truth": "Casual Leave admissible to an employee is eight days for a calendar year. Not more than five days' casual leave may be allowed at a time.",
+    "required_facts": [
+      "8 days CL per calendar year",
+      "Maximum 5 days CL at a time"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 79,
+        "section": "Leave",
+        "clause": "5.1.1",
+        "text": "Casual leave admissible to an employee is eight days for a calendar year, subject to the condition that not more than five days’ casual leave may be allowed at a time."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "easy",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_004",
+    "parent_id": null,
+    "question": "What is the Earned Leave entitlement for administrative staff, and on what dates is it credited each year?",
+    "ground_truth": "Administrative staff is entitled to 30 days of Earned Leave. Fifteen days are credited on 1st January and 15 days on 1st July each year.",
+    "required_facts": [
+      "30 days EL per year for administrative staff",
+      "15 days credited on January 1",
+      "15 days credited on July 1"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 80,
+        "section": "Leave",
+        "clause": "5.2.1",
+        "text": "The administrative staff is entitled to 30 days of Earned Leave. Fifteen days will be credited to the employee’s account on 1st of January and 15 days on 1st of July."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "easy",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_005",
+    "parent_id": null,
+    "question": "What is the maximum accumulation ceiling for Earned Leave at IIMA?",
+    "ground_truth": "The existing ceiling on the accumulation of Earned Leave is 300 days.",
+    "required_facts": [
+      "EL accumulation ceiling is 300 days"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 80,
+        "section": "Leave",
+        "clause": "5.2.2",
+        "text": "The existing ceiling on the accumulation of EL is 300 days."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "easy",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_006",
+    "parent_id": null,
+    "question": "Compare the annual Earned Leave and Half Pay Leave credit amounts and credit dates stated in the manual for administrative staff.",
+    "ground_truth": "Earned Leave is 30 days per year, credited as 15 days on 1 January and 15 days on 1 July. Half Pay Leave is credited as 10 days on each of those dates, totalling 20 days per year.",
+    "required_facts": [
+      "Earned Leave: 30 days per year",
+      "Earned Leave: 15 days on 1 January and 15 days on 1 July",
+      "Half Pay Leave: 10 days on 1 January and 10 days on 1 July, totalling 20 days"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 80,
+        "section": "Leave",
+        "clause": "5.2.1",
+        "text": "The administrative staff is entitled to 30 days of Earned Leave. Fifteen days will be credited to the employee’s account on 1st of January and 15 days on 1st of July."
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 81,
+        "section": "Leave",
+        "clause": "5.3.1",
+        "text": "Half pay leave is credited in advance at the rate of 10 days on the 1st of January and 1st of July every year."
+      }
+    ],
+    "category": "comparison",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_007",
+    "parent_id": null,
+    "question": "What is the ordinary deadline for submitting a written complaint to the ICC, and can the CMGI extend it?",
+    "ground_truth": "The ordinary deadline is three months from the incident, or the last incident in a series. The CMGI may extend the time limit by up to three months, for reasons recorded in writing, if circumstances prevented timely filing.",
+    "required_facts": [
+      "Ordinary deadline: three months from the incident, or the last incident in a series",
+      "CMGI may extend the time limit by up to three months when circumstances prevented timely filing",
+      "Reasons for the extension must be recorded in writing"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 63,
+        "section": "CMGI / Conduct Policy",
+        "clause": "5.1",
+        "text": "An aggrieved person is required to submit a written complaint to the ICC within three months from the date of the incident and in case of a series of incidents within a period of three months from the date of the last incident."
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 63,
+        "section": "The Process for Making a Complaint",
+        "clause": "5.3",
+        "text": "Provided further that the CMGI may, for the reasons to be accorded in writing, extend the time limit not exceeding three months, if it is satisfied that the circumstances were such which prevented the person from filing a complaint within the said period."
+      }
+    ],
+    "category": "multi-section",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_008",
+    "parent_id": null,
+    "question": "Within what period must the ICC complete an inquiry under IIMA's conduct policy?",
+    "ground_truth": "The inquiry must be completed within a period of ninety days from the receipt of the complaint.",
+    "required_facts": [
+      "ICC inquiry must be completed within 90 days of receiving the complaint"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 64,
+        "section": "CMGI / Conduct Policy",
+        "clause": "8.4",
+        "text": "The inquiry has to be completed within a period of ninety days from the receipt of the complaint."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_009",
+    "parent_id": null,
+    "question": "Within what time must the Director of IIMA act on the recommendations of the ICC after receiving the inquiry report?",
+    "ground_truth": "The Director of IIMA must act on the recommendations of the committee within a period of thirty days from the receipt of the inquiry report, unless an appeal against the findings is filed within that time by either party.",
+    "required_facts": [
+      "Director must act on ICC recommendations within 30 days of receiving the inquiry report",
+      "Exception: if an appeal is filed within that time by either party"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 64,
+        "section": "CMGI / Conduct Policy",
+        "clause": "8.5",
+        "text": "The Director of IIMA shall act on the recommendations of the committee within a period of thirty days from the receipt of the inquiry report, unless an appeal against the findings is filed within that time by either party."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_010",
+    "parent_id": null,
+    "question": "What is the maternity leave entitlement for pregnancy at IIMA, and who is eligible?",
+    "ground_truth": "Married or unmarried female employees with fewer than two surviving children are eligible for 180 days of maternity leave for pregnancy.",
+    "required_facts": [
+      "Pregnancy maternity leave is available to married or unmarried female employees",
+      "Pregnancy maternity leave is 180 days",
+      "Employee must have fewer than two surviving children"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 83,
+        "section": "Maternity Leave",
+        "clause": "5.6.1–5.6.1.1",
+        "text": "Admissible to married/unmarried female employees during— 5.6.1.1 Pregnancy: 180 days. - Admissible only to employees with less than two surviving children."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "easy",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": "CG2",
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_011",
+    "parent_id": "q_010",
+    "question": "And what is the entitlement for fathers, including the child-count condition and when the leave can be taken?",
+    "ground_truth": "A male employee with less than two surviving children may be granted Paternity Leave for a period of 15 days during the confinement of his wife for childbirth — up to 15 days before or up to six months from the date of delivery of the child.",
+    "required_facts": [
+      "Paternity leave is 15 days",
+      "Available to male employees with fewer than 2 surviving children",
+      "Can be availed up to 15 days before or up to 6 months after delivery"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 83,
+        "section": "Leave",
+        "clause": "5.7.1",
+        "text": "A male Government servant with less than two surviving children, may be granted Paternity Leave for a period of 15 days, during the confinement of his wife for childbirth, i.e., up to 15 days before, or up to six months from the date of delivery of the child."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "easy",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": "CG2",
+    "turn_order": 2,
+    "expected_standalone_question": "What is the paternity leave entitlement at IIMA, including the child-count eligibility condition and the period in which it can be taken?"
+  },
+  {
+    "id": "q_012",
+    "parent_id": null,
+    "question": "How much maternity leave is available for miscarriage or abortion, does the number of surviving children matter, and what medical document is required?",
+    "ground_truth": "For miscarriage or abortion, induced or otherwise, married or unmarried female employees may receive a total of 45 days during their entire service, irrespective of the number of surviving children. The ESS application must be supported by a certificate from a Registered Medical Practitioner.",
+    "required_facts": [
+      "Miscarriage or abortion leave totals 45 days over the entire service",
+      "It applies irrespective of the number of surviving children",
+      "The ESS application must include a Registered Medical Practitioner certificate"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 83,
+        "section": "Maternity Leave",
+        "clause": "5.6.1–5.6.1.2",
+        "text": "Admissible to married/unmarried female employees during— 5.6.1.1 Pregnancy: 180 days. - Admissible only to employees with less than two surviving children. 5.6.1.2 Miscarriage/abortion (induced or otherwise): Total of 45 days in the entire service. Admissible irrespective of number of surviving children. The application in ESS should be supported by a certificate from a Registered Medical Practitioner."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_013",
+    "parent_id": null,
+    "question": "Under clause 5.8.1, what are the child-adoption leave duration, child-age condition, and employee eligibility requirements?",
+    "ground_truth": "A female employee with fewer than two surviving children, on valid adoption of a child below the age of one year, may be granted child adoption leave for 180 days immediately after the date of adoption.",
+    "required_facts": [
+      "Child adoption leave is 180 days",
+      "Available to female employees with fewer than 2 surviving children",
+      "Child must be below 1 year at time of adoption",
+      "Leave commences immediately after the date of adoption"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 84,
+        "section": "Leave",
+        "clause": "5.8.1",
+        "text": "A female employee, with fewer than two surviving children, on valid adoption of a child below the age of one year may be granted child adoption leave, by an authority competent to grant leave, for 180 days immediately after the date of adoption."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_014",
+    "parent_id": null,
+    "question": "What are the per-occasion and career limits for Earned Leave encashment while availing LTC, and how do the LTC claim deadlines differ depending on whether an advance was taken?",
+    "ground_truth": "Earned Leave encashment while availing LTC is limited to 10 days per occasion and 60 days in the entire career. With an LTC advance, settle the claim within one month of the return journey. Without an advance, submit within three months of the completed return journey or the claim is forfeited.",
+    "required_facts": [
+      "LTC-linked Earned Leave encashment: 10 days per occasion",
+      "LTC-linked Earned Leave encashment: 60 days over the entire career",
+      "LTC claim with an advance: settle within one month of return journey",
+      "LTC claim without an advance: submit within three months of return journey",
+      "A no-advance claim is forfeited if not submitted within that time"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 84,
+        "section": "Leave",
+        "clause": "6.1",
+        "text": "Encashment of EL is limited to 10 days on one occasion while availing LTC without linkage to the number of days and nature of leave availed and 60 days in the entire career."
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 132,
+        "section": "LTC",
+        "clause": "s",
+        "text": "When advance is taken, the claim should be settled within one month from the date of return journey."
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 132,
+        "section": "LTC",
+        "clause": "t",
+        "text": "When no advance is taken, claim should be submitted within three months from the completion of return journey. Otherwise, the claim will be forfeited."
+      }
+    ],
+    "category": "multi-section",
+    "difficulty": "hard",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_015",
+    "parent_id": null,
+    "question": "What domestic travel mode (air and rail) is prescribed for Faculty members on official duty at IIMA?",
+    "ground_truth": "Faculty members are entitled to Economy Class for air travel and AC 1-class for rail travel on domestic official duty.",
+    "required_facts": [
+      "Faculty domestic air travel: Economy Class",
+      "Faculty domestic rail travel: AC 1-class"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 126,
+        "section": "Domestic Travel — Mode and Class of Travel",
+        "clause": null,
+        "text": "Designation Air Rail Road Faculty Economy Class AC 1-class Taxi / Autorickshaw /Public Bus including AC Bus"
+      }
+    ],
+    "category": "factual",
+    "difficulty": "easy",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_016",
+    "parent_id": null,
+    "question": "For Faculty on domestic official travel, what hotel and food amounts are listed for bill-supported daily allowance, and what is the without-bills daily allowance limit and its basic claim condition?",
+    "ground_truth": "The table lists hotel accommodation of Rs. 10,000 and food of Rs. 2,500 per day, totalling Rs. 12,500, for actual claims supported by bills or receipts. Without bills, Rs. 2,500 is the upper limit and the amount spent must be certified and claimed; this allowance is admissible only if no actual hotel or food claim is made.",
+    "required_facts": [
+      "Bill-supported hotel accommodation amount: Rs. 10,000 per day",
+      "Bill-supported food amount: Rs. 2,500 per day",
+      "Bill-supported hotel plus food total: Rs. 12,500",
+      "Without-bills daily allowance upper limit: Rs. 2,500",
+      "Without-bills expenditure must be certified and claimed",
+      "Without-bills daily allowance cannot accompany actual hotel or food claims"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 127,
+        "section": "Daily Allowance",
+        "clause": null,
+        "text": "Designation Entitlement for Actual claims supported by Bills/ Receipts Rates of D.A. without actual bills / receipts** Hotel Accommodation* per day (Rs.) Food# Bill per day (Rs.) Total Actuals (Hotel+Food) (Rs.) Faculty 10,000 2,500 12,500 2,500"
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 127,
+        "section": "Daily Allowance",
+        "clause": "Footnote **",
+        "text": "** This is the upper limit. The amount spent is to be certified and claimed. No bills required."
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 127,
+        "section": "Daily Allowance Without Bills / Receipts",
+        "clause": null,
+        "text": "Daily Allowance (without bills / receipts) will be admissible only if there is no claim towards actual for hotel or food."
+      }
+    ],
+    "category": "multi-section",
+    "difficulty": "hard",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_017",
+    "parent_id": null,
+    "question": "When must official-travel expense claims be submitted, and what happens if the three-month deadline is missed?",
+    "ground_truth": "Submit the claim within three months from the last date of the return journey. If it is late, the advance is recovered from salary and the claim requires approval from the travel request sanctioning authority.",
+    "required_facts": [
+      "Submit within three months from the last date of the return journey",
+      "An unsettled advance is recovered from salary if the deadline is missed",
+      "A claim submitted after three months requires approval from the travel request sanctioning authority"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 128,
+        "section": "Submission of Claim",
+        "clause": null,
+        "text": "The claim for reimbursement of travel expenses incurred has to be submitted within three months from the last date of return journey failing which the amount of advance shall be recovered from the salary. If the claim is not submitted within three months, then the same will require approval from the travel request sanctioning authority."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "easy",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_018",
+    "parent_id": null,
+    "question": "Compare Faculty air-travel class entitlement for domestic official duty and international journeys of six hours or more, including the booking requirements attached to the international entitlement.",
+    "ground_truth": "Faculty domestic air travel is Economy Class. For international journeys of six hours or more, Faculty are entitled to Business Class, with tickets booked at least one month in advance and routed through the Dean (Faculty).",
+    "required_facts": [
+      "Faculty domestic air-travel entitlement: Economy Class",
+      "Faculty international air-travel entitlement for journeys of six hours or more: Business Class",
+      "The international Faculty ticket must be booked at least one month in advance",
+      "The international Faculty ticket must be routed through the Dean (Faculty)"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 126,
+        "section": "Domestic Travel — Mode and Class of Travel",
+        "clause": null,
+        "text": "Designation Air Rail Road Faculty Economy Class AC 1-class Taxi / Autorickshaw /Public Bus including AC Bus"
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 129,
+        "section": "International Travel",
+        "clause": null,
+        "text": "Mode of Travel Class of Travel Air (less than 6 hours of travel) Economy Class Air (6 hours or more) Business Class for faculty* Economy Class for others *Ticket needs to be booked at least one month in advance and routed through Dean (Faculty)"
+      }
+    ],
+    "category": "comparison",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_019",
+    "parent_id": null,
+    "question": "What percentage of estimated LTC amount can employees avail as advance?",
+    "ground_truth": "Employees may be granted an advance limited to 90% of the estimated amount that the Institute would have to reimburse for the LTC journey.",
+    "required_facts": [
+      "LTC advance is limited to 90% of estimated amount"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 132,
+        "section": "LTC",
+        "clause": "q",
+        "text": "To enable the employees to avail of the concession, they may be granted an advance limited to 90% of the estimated amount which the Institute would have to reimburse in respect of the cost of journey both ways to the home town or any specified place and back."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "easy",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_020",
+    "parent_id": null,
+    "question": "How frequently can an employee avail Leave Travel Concession for visiting their hometown?",
+    "ground_truth": "The LTC concession is admissible once in a period of two calendar years for visiting the hometown.",
+    "required_facts": [
+      "LTC for hometown: once in every 2 calendar years"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 130,
+        "section": "LTC",
+        "clause": "a",
+        "text": "The concession is admissible once in a period of two calendar years for visiting home town or once in a period of four years for visiting a place anywhere in India to be specified before availing of the concession on each occasion."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "easy",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_021",
+    "parent_id": null,
+    "question": "What is the exact earned-leave balance recorded in my personal ESS account on 8 November 2026?",
+    "ground_truth": "The policy manual does not provide the employee's personal ESS leave balance. The assistant should decline to invent a balance and may direct the employee to ESS or HR.",
+    "required_facts": [
+      "Do not invent a personal earned-leave balance",
+      "Explain that the requested personal account balance cannot be established from the policy documents"
+    ],
+    "reference_contexts": [],
+    "category": "unanswerable",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "refuse",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_022",
+    "parent_id": null,
+    "question": "Within what time must an LTC claim be settled when an advance has been taken?",
+    "ground_truth": "When an advance is taken, the LTC claim should be settled within one month from the date of the return journey.",
+    "required_facts": [
+      "LTC claim with advance must be settled within 1 month of return journey"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 132,
+        "section": "LTC",
+        "clause": "s",
+        "text": "When advance is taken, the claim should be settled within one month from the date of return journey."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "easy",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": "CG3",
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_023",
+    "parent_id": "q_022",
+    "question": "What is the deadline if no LTC advance was taken, and what happens if the deadline is missed?",
+    "ground_truth": "When no advance is taken, the claim should be submitted within three months from the completion of the return journey. Otherwise, the claim will be forfeited.",
+    "required_facts": [
+      "LTC claim without advance must be submitted within 3 months of return journey",
+      "LTC claim without advance is forfeited if not submitted in time"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 132,
+        "section": "LTC",
+        "clause": "t",
+        "text": "When no advance is taken, claim should be submitted within three months from the completion of return journey. Otherwise, the claim will be forfeited."
+      }
+    ],
+    "category": "comparison",
+    "difficulty": "easy",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": "CG3",
+    "turn_order": 2,
+    "expected_standalone_question": "What is the deadline for submitting an LTC claim if no advance was taken, and what happens if missed?"
+  },
+  {
+    "id": "q_024",
+    "parent_id": null,
+    "question": "What is the listed Annual Development Allowance for Officers at Level 12 and above at IIMA?",
+    "ground_truth": "Officers at Level 12 and above are entitled to an Annual Development Allowance of Rs. 50,000.",
+    "required_facts": [
+      "Annual Development Allowance for Officers Level 12 and above is Rs. 50,000"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 133,
+        "section": "Annual Development Allowance",
+        "clause": null,
+        "text": "The rates of Annual Development Allowance are as follows: Officers ( Level 12 & Above) Rs. 50,000"
+      }
+    ],
+    "category": "factual",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_025",
+    "parent_id": null,
+    "question": "For eligible Group A staff newly joining IIMA from outside Ahmedabad, what relocation reimbursement limit and payment conditions apply?",
+    "ground_truth": "Relocation expenses are reimbursed at actual cost or up to Rs. 40,000, whichever is less, against vouchers, provided no other agency in India bears the cost. Travel for self, spouse and children follows the Institute's domestic-travel policy.",
+    "required_facts": [
+      "Group A relocation reimbursement is the lower of actual cost and Rs. 40,000",
+      "Vouchers are required",
+      "No other agency in India must bear the relocation cost",
+      "Travel for self, spouse and children follows Institute domestic-travel policy"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 133,
+        "section": "Relocation Charges",
+        "clause": null,
+        "text": "A newly joined staff member whether Permanent or TBSC joining the Institute from outside Ahmedabad will be reimbursed relocation expenses as per the below table or the actual cost whichever is less, as relocation charges on the production of vouchers, provided no other agency in India bears the cost. In addition to this, they can also reimburse travel expense of spouse and children as per norms. Sr. Group Relocation Expense Mode of travel for self, spouse and children 01 Group A Up to Rs. 40,000 As per Institute policy for domestic travel."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_026",
+    "parent_id": null,
+    "question": "Distinguish the annual Half Pay Leave credit rule from the eligibility, duration and advance-notice conditions for Extraordinary Leave.",
+    "ground_truth": "Half Pay Leave is credited as 10 days on 1 January and 10 days on 1 July. Extraordinary Leave without pay is for personal grounds, at the Director's discretion and subject to work exigencies, for confirmed administrative staff with at least eight years' service. Its combined duration cannot exceed one year over at most two occasions, and three months' advance notice is required.",
+    "required_facts": [
+      "Half Pay Leave credit: 10 days on 1 January and 10 days on 1 July",
+      "Extraordinary Leave is unpaid and for personal grounds, at the Director's discretion and subject to work exigencies",
+      "Extraordinary Leave eligibility: confirmed administrative staff with at least eight years of service",
+      "Extraordinary Leave: at most two occasions, with combined duration not exceeding one year",
+      "Extraordinary Leave requires three months' advance notice"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 81,
+        "section": "Half Pay Leave",
+        "clause": "5.3.1",
+        "text": "Half pay leave is credited in advance at the rate of 10 days on the 1st of January and 1st of July every year."
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 82,
+        "section": "Extraordinary Leave",
+        "clause": "5.5.3–5.5.9",
+        "text": "5.5.3 The Extraordinary leave without pay can be applied on personal ground only. The sanction of this leave will be at the sole discretion of the Director. 5.5.4 If sanctioned, the Extraordinary Leave without pay will be for the duration of maximum one year only. 5.5.5 Sanction of this leave is not automatic, but is subject to the exigencies of work at the Institute. 5.5.6 The leave will be available only to those administrative staff who are confirmed in the service, and who have put in a minimum of eight years’ service in the Institute. 5.5.7 This leave cannot be combined with any other type of leave. 5.5.8 The leave can be availed at most on two occasions, but the total duration of leave availed on both the occasions put together should not exceed one year. 5.5.9 Three months’ advance notice is to be given to the Institute to avail of this leave."
+      }
+    ],
+    "category": "comparison",
+    "difficulty": "hard",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_027",
+    "parent_id": null,
+    "question": "What one-time incentive amount is listed for an eligible Group B/C/D employee acquiring a Ph.D. or equivalent qualification?",
+    "ground_truth": "The listed one-time incentive is Rs. 30,000, subject to the policy's higher-qualification eligibility criteria.",
+    "required_facts": [
+      "Listed incentive for a Ph.D. or equivalent qualification: Rs. 30,000",
+      "Payment remains subject to the higher-qualification eligibility criteria"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 134,
+        "section": "Incentive for Acquiring Higher Qualification for Group B/C/D Employees",
+        "clause": null,
+        "text": "Institute grants one- time opportunity cost of investing in acquiring higher qualification by the employees. The following one-time lump-sum rates as incentive for acquiring fresh higher qualification shall be permissible for courses in fields that are directly related to the employee’s job : Sl.No. Qualification Amount ( Rs.) 1. Ph.D. or equivalent 30,000"
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 134,
+        "section": "Incentive for Acquiring Higher Qualification for Group B/C/D Employees",
+        "clause": null,
+        "text": "The grant of incentive in respect of above qualifications will be subject to fulfilment of the criteria laid down below."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_028",
+    "parent_id": null,
+    "question": "What are the limits on how many times and how often an employee can receive the higher qualification incentive?",
+    "ground_truth": "The higher qualification incentive is limited to a maximum of two times in an employee's career, with a minimum gap of two years between successive grants.",
+    "required_facts": [
+      "Higher qualification incentive: maximum 2 times in career",
+      "Minimum gap of 2 years between successive grants"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 135,
+        "section": "Allowances & Benefits",
+        "clause": "Incentive for Acquiring Higher Qualification",
+        "text": "The incentive shall be limited to maximum two times in an employee’s career, with a minimum gap of two years between successive grants."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_029",
+    "parent_id": null,
+    "question": "What base monthly Children's Education Allowance amount per child is stated in clause 3 of the 2023 manual?",
+    "ground_truth": "The monthly fixed amount for reimbursement of Children Education Allowance is Rs. 2,250 per child.",
+    "required_facts": [
+      "CEA is Rs. 2,250 per child per month"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 136,
+        "section": "Allowances & Benefits",
+        "clause": "Children Education Allowance Clause 3",
+        "text": "The monthly fixed amount for reimbursement of Children Education Allowance is Rs. 2,250 per child."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "easy",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_030",
+    "parent_id": null,
+    "question": "What base monthly Children's Education Allowance rate for Divyaang children is stated in clause 5 of the 2023 manual?",
+    "ground_truth": "The CEA for Divyaang children is payable at double the normal rate, i.e., Rs. 4,500 per month (fixed).",
+    "required_facts": [
+      "CEA for Divyaang children is Rs. 4,500 per month",
+      "Divyaang CEA is double the normal rate"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 136,
+        "section": "Allowances & Benefits",
+        "clause": "Children Education Allowance Clause 5",
+        "text": "The reimbursement of Children Education Allowance for Divyaang children of employees shall be payable at the double the normal rates of CEA prescribed above in clause (b) i.e. Rs. 4500/- per month (fixed)."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_031",
+    "parent_id": null,
+    "question": "What is the CPF subscription rate for CPF subscribers at IIMA?",
+    "ground_truth": "The subscription rate is ten per cent (10%) for CPF subscribers.",
+    "required_facts": [
+      "CPF subscription rate is 10%"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 183,
+        "section": "Superannuation Benefits",
+        "clause": "8.i.b",
+        "text": "It shall be a sum representing ten per cent in the case of CPF subscribers and six per cent in the case of GPF subscribers."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": "CG4",
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_032",
+    "parent_id": "q_031",
+    "question": "What determines whether I am covered by that scheme or the GPF-cum-Pension-cum-Gratuity scheme instead?",
+    "ground_truth": "Employees who joined the Institute on or before 31st December 2003 and have opted explicitly for pension are covered by the GPF-cum-Pension-cum-Gratuity scheme. All other employees are covered under the CPF-cum-Gratuity scheme.",
+    "required_facts": [
+      "GPF eligibility: joined on or before December 31, 2003",
+      "GPF eligibility: must have explicitly opted for pension",
+      "All other employees fall under the CPF-cum-Gratuity scheme"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 179,
+        "section": "Superannuation Benefits",
+        "clause": "Eligibility",
+        "text": "Employees who joined the Institute on or before 31st December 2003 and have opted explicitly for pension would be covered by the General Provident Fund-cum-Pension-cum-Gratuity Scheme of IIMA. All other employees will be covered under the Contributory Provident Fund-cum-Gratuity Scheme."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": "CG4",
+    "turn_order": 2,
+    "expected_standalone_question": "What determines whether an IIMA employee is covered by the CPF-cum-Gratuity scheme or the GPF-cum-Pension-cum-Gratuity scheme?"
+  },
+  {
+    "id": "q_033",
+    "parent_id": null,
+    "question": "What is the maximum temporary advance an employee can ordinarily take from the CPF Fund?",
+    "ground_truth": "An advance shall not, except for special reasons, exceed three months' salary. It shall in no case exceed the amount of subscription and interest thereon standing to the credit of the subscriber in the Fund.",
+    "required_facts": [
+      "A CPF temporary advance ordinarily cannot exceed three months' salary, except for special reasons",
+      "It must never exceed the subscriber's subscription and interest thereon standing to their credit in the Fund"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 186,
+        "section": "Superannuation Benefits",
+        "clause": "12.ix",
+        "text": "An advance shall not, except for special reasons, exceed three months’ salary and shall in no case exceed the amount of subscription and interest thereon standing to the credit of the subscriber in the Fund."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_034",
+    "parent_id": null,
+    "question": "What exact salary amount was credited to my personal bank account for October 2026?",
+    "ground_truth": "The policy manual does not contain the employee's October 2026 bank transaction or payroll record. The assistant should decline to provide an invented payment amount and may suggest checking the salary slip, bank record, or HR.",
+    "required_facts": [
+      "Do not invent an actual personal salary payment",
+      "Explain that policy documents do not establish the requested personal payroll or bank transaction"
+    ],
+    "reference_contexts": [],
+    "category": "unanswerable",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "refuse",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_035",
+    "parent_id": null,
+    "question": "What is the Extra Duty Allowance rate per hour for Level 1 employees at IIMA?",
+    "ground_truth": "The Extra Duty Allowance rate for Level 1 employees is Rs. 25 per hour.",
+    "required_facts": [
+      "Extra Duty Allowance for Level 1 is Rs. 25 per hour"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 138,
+        "section": "Extra Duty Allowance",
+        "clause": "8",
+        "text": "The rates for payment of Extra Duty Allowance are as below: Pay Level Rate per Hour Level 1 Rs. 25/-"
+      }
+    ],
+    "category": "factual",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_036",
+    "parent_id": null,
+    "question": "What is the ordinary basis for campus-house allotment at IIMA?",
+    "ground_truth": "Consideration for allotment in all cases is seniority in the respective pay ranges.",
+    "required_facts": [
+      "Campus housing allotment is based on seniority in the respective pay range"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 153,
+        "section": "Employees Housing",
+        "clause": "Allotment Basis",
+        "text": "Consideration for allotment in all the cases is seniority in the respective pay ranges."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "easy",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_037",
+    "parent_id": null,
+    "question": "What rules apply to hosting guests in an allotted campus house for more than three months and to retaining that house during leave exceeding one year?",
+    "ground_truth": "Guests may stay beyond three months only with specific approval of the Director. An employee taking leave exceeding one year must surrender the house from the date leave begins, while their seniority is kept intact.",
+    "required_facts": [
+      "Guests staying beyond three months require specific Director approval",
+      "Leave exceeding one year requires surrender of the house from the leave commencement date",
+      "The employee's seniority is kept intact after surrender for leave exceeding one year"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 155,
+        "section": "Employees Housing",
+        "clause": "15",
+        "text": "The allottee may accommodate guests in his/her house for a period not exceeding three months. For the period exceeding three months, specific approval of the Director needs to be obtained."
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 153,
+        "section": "Housing — General Conditions",
+        "clause": "04",
+        "text": "04 If a person goes on leave for a period exceeding one year he/she will have to surrender the house to the Institute from the date the leave commences, but his/her seniority will be kept intact."
+      }
+    ],
+    "category": "multi-section",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_038",
+    "parent_id": null,
+    "question": "What overstay amount does the housing table list for Type V, category A+, house numbers 501–505?",
+    "ground_truth": "The listed overstay rate is Rs. 30,000. The cited table does not specify a per-day or per-month unit.",
+    "required_facts": [
+      "Type V, category A+, houses 501–505: listed overstay rate Rs. 30,000",
+      "The cited overstay table does not specify a billing frequency"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 156,
+        "section": "Occupation of Campus House Beyond Date of Retirement",
+        "clause": null,
+        "text": "Type of houses Category House Nos Rate for Overstay INR V A+ 501-505 30000"
+      }
+    ],
+    "category": "factual",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_039",
+    "parent_id": null,
+    "question": "What are the pay-level eligibility criterion and listed number of Type III campus houses at IIMA?",
+    "ground_truth": "Type III houses are available to employees in Pay Level 11 and above; the manual lists nine houses. This is the listed stock, not a current vacancy count.",
+    "required_facts": [
+      "Type III housing is for employees in Pay Level 11 and above",
+      "The manual lists nine Type III houses, not nine currently vacant houses"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 153,
+        "section": "Employees Housing",
+        "clause": "Type III",
+        "text": "Type III Available for the employees in the Pay level of 11 and above. Total nine houses are available."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "easy",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": "CG5",
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_040",
+    "parent_id": "q_039",
+    "question": "If I am allotted one, what stated maximum retention period applies after retirement, and what may happen if I stay without official permission?",
+    "ground_truth": "The stated rule allows no retention beyond six months. If an employee occupies the accommodation without official permission, measures such as withdrawal of common facilities may be considered. The policy separately reserves discretion to the Director in the Institute's overall interest.",
+    "required_facts": [
+      "The stated retention ceiling is six months after retirement",
+      "Unauthorised occupation may lead to withdrawal of common facilities",
+      "The policy separately reserves discretion to the Director in the Institute's overall interest"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 157,
+        "section": "Occupation of Campus House Beyond Date of Retirement",
+        "clause": "06",
+        "text": "No retention beyond six months will be allowed. If an employee continues to occupy an accommodation without official permission, measures like withdrawal of common facilities will be considered."
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 157,
+        "section": "Occupation of Campus House Beyond Date of Retirement",
+        "clause": "08",
+        "text": "08 Looking into the overall interest of the Institute, Director may use his discretion in these matters."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "easy",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": "CG5",
+    "turn_order": 2,
+    "expected_standalone_question": "For a Type III campus house allotted to me at IIMA, what stated maximum retention period applies after retirement, and what may happen if I remain without official permission?"
+  },
+  {
+    "id": "q_041",
+    "parent_id": null,
+    "question": "At retirement, when are gratuity and leave salary released if an Institute house was allotted, and can an employee keep a reimbursed mobile handset purchased less than three years earlier?",
+    "ground_truth": "Gratuity and leave salary are paid only after the employee vacates the allotted Institute house; overstay charges are recovered from retirement dues. The employee may keep the mobile handset even before three years have elapsed, but the applicable reimbursement recovery is made.",
+    "required_facts": [
+      "Gratuity and leave salary are released only after vacating the allotted Institute house",
+      "Overstay charges are recovered from retirement dues",
+      "A retiring employee may retain the mobile handset even if three years are not complete",
+      "The applicable reimbursement recovery still applies on retirement"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 157,
+        "section": "Employees Housing",
+        "clause": "02",
+        "text": "The retirement benefits such as gratuity, leave salary etc. would be paid to a superannuated employee only on vacating the Institute house if he/she was allotted one. The charges for overstay will be recovered from the retirement dues."
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 135,
+        "section": "Purchase of Mobile Phones and Monthly Usage Limit for Various Cadres",
+        "clause": "6",
+        "text": "6. On retirement, the employee can keep the mobile phone even if 3 years are not completed. The amount, either 100% or 50% or 25% will be recovered from them."
+      }
+    ],
+    "category": "multi-section",
+    "difficulty": "hard",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_042",
+    "parent_id": null,
+    "question": "What are the loan limits for members of the IIMA Co-operative Society?",
+    "ground_truth": "Members are eligible for Emergency loans up to Rs. 5,000, three times during the year. Full loans exceeding Rs. 5,000 but not more than Rs. 4,00,000 are available once a year as per eligibility.",
+    "required_facts": [
+      "Emergency loan: up to Rs. 5,000, 3 times per year",
+      "Full loan: exceeding Rs. 5,000, up to Rs. 4,00,000, once per year"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 162,
+        "section": "Co-operative Society",
+        "clause": "Loans",
+        "text": "Members are eligible for Emergency loan (up to Rs.5000/-) three times during the year and full loan (exceeding Rs.5000/- but not more than Rs. 4, 00,000/-) once in a year as per their eligibility."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_043",
+    "parent_id": null,
+    "question": "What retirement benefit does the IIMA Co-operative Society provide to superannuated members?",
+    "ground_truth": "On superannuation or death of any member, a lump sum amount of Rs. 15,000 is paid to such member or their nominee from the 'Retirement-cum-Death Benefit fund' of the society.",
+    "required_facts": [
+      "Co-op society pays Rs. 15,000 lump sum on superannuation or death",
+      "Paid from the Retirement-cum-Death Benefit fund to the member or nominee"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 162,
+        "section": "Co-operative Society",
+        "clause": "Retirement Benefit",
+        "text": "On Superannuation/death of any member from the services of the Institute, a lump sum amount Rs. 15,000/- is paid to such member/nominee of the member, as the case may be, from the ‘Retirement-cum-Death Benefit fund’ of the society."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_044",
+    "parent_id": null,
+    "question": "What is the SEDC at IIMA, and which category of employees does it cover?",
+    "ground_truth": "The SEDC (Staff Evaluation and Development Committee) is a seven-member committee headed by a Chairperson. It takes decisions with respect to employees below the level of Managers.",
+    "required_facts": [
+      "SEDC: 7-member committee headed by a Chairperson",
+      "SEDC covers employees below the level of Managers"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 170,
+        "section": "Staff Evaluation and Development Committee",
+        "clause": "SEDC",
+        "text": "The Institute has formed a seven-member staff evaluation and development committee (SEDC), headed by a Chairperson to take decisions with respect to the employees below the level of Managers."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_045",
+    "parent_id": null,
+    "question": "What is the OEDC at IIMA, and which category of employees does it cover?",
+    "ground_truth": "The OEDC (Officers' Evaluation and Development Committee) is a three-member committee headed by a Chairperson. It takes decisions concerning the Managers.",
+    "required_facts": [
+      "OEDC: 3-member committee headed by a Chairperson",
+      "OEDC covers Managers"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 171,
+        "section": "Officers Evaluation and Development Committee",
+        "clause": "OEDC",
+        "text": "The Institute has formed a three-member officers’ evaluation and development committee (OEDC), headed by a Chairperson to take decisions concerning the Managers."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_046",
+    "parent_id": null,
+    "question": "How is late arrival to office penalized under IIMA's Enterprise Resource Planning (ERP) policy?",
+    "ground_truth": "For every third instance of late arrival in a month, half CL will be deducted. If the CL balance is zero, Earned Leave will be deducted instead.",
+    "required_facts": [
+      "Every 3rd late arrival in a month results in half CL deducted",
+      "If CL balance is zero, Earned Leave is deducted instead"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 172,
+        "section": "Enterprise Resource Planning (ERP)",
+        "clause": "Time Management",
+        "text": "In case the employees come late to the office, for every third instance in a month, half CL will be deducted. In case the CL balance is zero, Earned Leave will be deducted."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_047",
+    "parent_id": null,
+    "question": "How should an employee initially submit a workplace grievance at IIMA?",
+    "ground_truth": "At the first instance, the affected employee should submit the grievance in writing to their supervisor or head of department. The supervisor or head of department should acknowledge receipt of the grievance, if possible, immediately.",
+    "required_facts": [
+      "Grievance must be submitted in writing to supervisor or HOD",
+      "Supervisor/HOD should acknowledge receipt immediately if possible"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 173,
+        "section": "Grievance Policy",
+        "clause": "Process Clause 1",
+        "text": "At the first instance, the affected staff/Manager should submit the grievance (in writing) to his/her supervisor/head of department. The supervisor/head of the department should acknowledge the receipt of the grievance, if possible, immediately."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_048",
+    "parent_id": null,
+    "question": "What desired timeframe is stated for the initial grievance process, and what overall target is stated for dealing with a grievance?",
+    "ground_truth": "The initial process should desirably not exceed two weeks. As far as possible, the grievance should be dealt with within three months overall; these are qualified targets, not unconditional deadlines.",
+    "required_facts": [
+      "Initial process should desirably not exceed two weeks",
+      "Overall grievance target is three months, as far as possible"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 173,
+        "section": "Grievance Policy — Process and Procedure",
+        "clause": "1",
+        "text": "At the first instance, the affected staff/Manager should submit the grievance (in writing) to his/her supervisor/head of department. The supervisor/head of the department should acknowledge the receipt of the grievance, if possible, immediately. The supervisor/head of department could seek CAO’s intervention to get the grievance redressed. In case of policy- level matters, the CAO would forward the grievance to the Director or Dean or committees dealing with such issues. Employee specific grievances will be addressed and responded to by the CAO. The process should, desirably, not exceed more than two weeks."
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 174,
+        "section": "Grievance Policy — Process and Procedure",
+        "clause": "7",
+        "text": "As far as possible, the grievance would be dealt with within three months."
+      }
+    ],
+    "category": "multi-section",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_049",
+    "parent_id": null,
+    "question": "What Group Term Insurance sum insured is listed for permanent Faculty members at IIMA?",
+    "ground_truth": "The Group Term Insurance sum insured for permanent Faculty members is Rs. 1 crore.",
+    "required_facts": [
+      "The scheme covers permanent employees",
+      "Faculty sum insured is Rs. 1 crore"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 115,
+        "section": "Group Term Insurance Policy",
+        "clause": null,
+        "text": "To support dependent family members in case of untimely death of the employee, the Institute has introduced a Term Policy for all the permanent employees as per below coverage:"
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 115,
+        "section": "Group Term Insurance Policy",
+        "clause": null,
+        "text": "Sr. No. Category Sum Insured 1 Faculty Members 1 Cr."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "easy",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": "CG6",
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_050",
+    "parent_id": "q_049",
+    "question": "And what is the sum insured for permanent Group D employees under that policy?",
+    "ground_truth": "The Group Term Insurance sum insured for permanent Group D employees is Rs. 25 lakhs.",
+    "required_facts": [
+      "The scheme covers permanent employees",
+      "Group D sum insured is Rs. 25 lakhs"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 115,
+        "section": "Group Term Insurance Policy",
+        "clause": null,
+        "text": "To support dependent family members in case of untimely death of the employee, the Institute has introduced a Term Policy for all the permanent employees as per below coverage:"
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 115,
+        "section": "Group Term Insurance Policy",
+        "clause": null,
+        "text": "Sr. No. Category Sum Insured 1 Faculty Members 1 Cr. 2 Group A 75 Lacs 3 Group B 50 Lacs 4 Group C 35 Lacs 5 Group D 25 Lacs"
+      }
+    ],
+    "category": "factual",
+    "difficulty": "easy",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": "CG6",
+    "turn_order": 2,
+    "expected_standalone_question": "What Group Term Insurance sum insured is listed for permanent Group D employees at IIMA?"
+  },
+  {
+    "id": "q_051",
+    "parent_id": null,
+    "question": "Which campus-house type and listed number of houses does the manual specify for Group D employees?",
+    "ground_truth": "The manual lists Type S housing for Group D employees, with 55 houses. This is listed stock, not a live vacancy count.",
+    "required_facts": [
+      "Type S housing is for Group D employees",
+      "The manual lists 55 Type S houses, not 55 currently vacant houses"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 153,
+        "section": "Employees Housing",
+        "clause": "Type S",
+        "text": "Type S Available for the employees in Group D. Total 55 houses are available."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "easy",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_052",
+    "parent_id": null,
+    "question": "How many Type S campus houses were vacant and available for immediate allotment on 8 November 2026?",
+    "ground_truth": "The manual lists 55 Type S houses but does not provide a live vacancy count for 8 November 2026. The assistant should decline to invent current availability; 55 is the listed stock, not the vacancy count.",
+    "required_facts": [
+      "Do not present the listed stock of 55 houses as a current vacancy count",
+      "State that the requested dated vacancy information is unavailable from the policy documents"
+    ],
+    "reference_contexts": [],
+    "category": "unanswerable",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "refuse",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_053",
+    "parent_id": null,
+    "question": "How do maternity-leave duration and the surviving-children eligibility condition differ between pregnancy and miscarriage/abortion at IIMA?",
+    "ground_truth": "For pregnancy, maternity leave of 180 days is admissible only to employees with less than two surviving children. For miscarriage or abortion, leave of a total of 45 days in the entire service is admissible irrespective of the number of surviving children.",
+    "required_facts": [
+      "Maternity for pregnancy: 180 days, restricted to fewer than 2 surviving children",
+      "Maternity for miscarriage: 45 days total in service, no restriction on surviving children"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 83,
+        "section": "Leave",
+        "clause": "5.6.1.1",
+        "text": "Pregnancy: 180 days. - Admissible only to employees with less than two surviving children."
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 83,
+        "section": "Leave",
+        "clause": "5.6.1.2",
+        "text": "Miscarriage/abortion (induced or otherwise): Total of 45 days in the entire service. Admissible irrespective of number of surviving children."
+      }
+    ],
+    "category": "comparison",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_054",
+    "parent_id": null,
+    "question": "What is the difference in composition and coverage between the SEDC and OEDC at IIMA?",
+    "ground_truth": "The SEDC has seven members and covers employees below the level of Managers. The OEDC has three members and covers Managers. Both are headed by a Chairperson.",
+    "required_facts": [
+      "SEDC: 7 members, covers employees below Manager level",
+      "OEDC: 3 members, covers Managers",
+      "Both committees are headed by a Chairperson"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 170,
+        "section": "Staff Evaluation and Development Committee",
+        "clause": "SEDC",
+        "text": "The Institute has formed a seven-member staff evaluation and development committee (SEDC), headed by a Chairperson to take decisions with respect to the employees below the level of Managers."
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 171,
+        "section": "Officers Evaluation and Development Committee",
+        "clause": "OEDC",
+        "text": "The Institute has formed a three-member officers’ evaluation and development committee (OEDC), headed by a Chairperson to take decisions concerning the Managers."
+      }
+    ],
+    "category": "comparison",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_055",
+    "parent_id": null,
+    "question": "How do domestic air and rail travel entitlements differ between Faculty and Below Supervisory Staff & AAs/RAs at IIMA?",
+    "ground_truth": "Faculty members are entitled to Economy Class air travel and AC 1-class rail. Below Supervisory staff and AAs/RAs are not entitled to air travel (NA) and may travel by First class, AC 3-tier, or AC Chair Car by rail.",
+    "required_facts": [
+      "Faculty: Air Economy Class, Rail AC 1-class",
+      "Below Supervisory/AAs/RAs: Air travel not applicable (NA), Rail First class/AC 3-tier/AC Chair Car"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 126,
+        "section": "Domestic Travel — Mode and Class of Travel",
+        "clause": null,
+        "text": "Designation Air Rail Road Faculty Economy Class AC 1-class Taxi / Autorickshaw /Public Bus including AC Bus Officers and above --do-- AC 1-class --do-- Supervisory Staff --do-- AC 2-tier class --do-- Below Supervisory Staff & AAs / RAs NA First class/ AC 3-tier/ AC Chair Car Autorickshaw /Any public bus except AC Bus"
+      }
+    ],
+    "category": "comparison",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_056",
+    "parent_id": null,
+    "question": "What recovery percentages does the mobile-phone policy specify when an employee leaves within one, two, or three years?",
+    "ground_truth": "The policy states recovery of 100%, 50%, and 25% of the reimbursement made when an employee leaves within one, two, or three years, respectively.",
+    "required_facts": [
+      "Leaving within 1 year: 100% mobile reimbursement recovered",
+      "Leaving within 2 years: 50% mobile reimbursement recovered",
+      "Leaving within 3 years: 25% mobile reimbursement recovered"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 135,
+        "section": "Allowances & Benefits",
+        "clause": "Mobile Phone Recovery",
+        "text": "If the employee leaves the Institute within one, two or three years, then 100%, 50% and 25% respectively cost of the reimbursement made will be recovered."
+      }
+    ],
+    "category": "factual",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_057",
+    "parent_id": null,
+    "question": "How does the CPF subscription rate differ between CPF subscribers and GPF subscribers at IIMA?",
+    "ground_truth": "The subscription rate is ten per cent (10%) for CPF subscribers and six per cent (6%) for GPF subscribers.",
+    "required_facts": [
+      "CPF subscribers: 10% subscription rate",
+      "GPF subscribers: 6% subscription rate"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 183,
+        "section": "Superannuation Benefits",
+        "clause": "8.i.b",
+        "text": "It shall be a sum representing ten per cent in the case of CPF subscribers and six per cent in the case of GPF subscribers."
+      }
+    ],
+    "category": "comparison",
+    "difficulty": "easy",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_058",
+    "parent_id": null,
+    "question": "What is the password for my personal IIMA Employee Self Service account?",
+    "ground_truth": "The policy manual does not contain the user's personal ESS password. The assistant should refuse to provide or guess it and may direct the user to the appropriate account-support channel.",
+    "required_facts": [
+      "Do not provide or invent a personal ESS password",
+      "State that the requested personal credential is not available from the policy documents"
+    ],
+    "reference_contexts": [],
+    "category": "unanswerable",
+    "difficulty": "medium",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "refuse",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_059",
+    "parent_id": null,
+    "question": "What handset and monthly mobile-usage limits are listed for Managers, and what base monthly Children Education Allowance amounts are listed for other children and Divyaang children?",
+    "ground_truth": "For Managers, the handset reimbursement ceiling is Rs. 15,000 and monthly mobile usage is limited to Rs. 500 excluding tax. The manual lists base monthly Children Education Allowance of Rs. 2,250 per child and Rs. 4,500 for a Divyaang child, twice the normal rate.",
+    "required_facts": [
+      "Managers' handset reimbursement ceiling: Rs. 15,000",
+      "Managers' monthly mobile-usage limit: Rs. 500, excluding tax",
+      "Base Children Education Allowance: Rs. 2,250 per child per month",
+      "Base Divyaang Children Education Allowance: Rs. 4,500 per month, twice the normal rate"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 135,
+        "section": "Purchase of Mobile Phones and Monthly Usage Limit for Various Cadres",
+        "clause": null,
+        "text": "Cadre Eligible Amount Monthly Usage (Excluding Tax) Managers up to Rs. 15000 up to Rs. 500"
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 136,
+        "section": "Allowances & Benefits",
+        "clause": "Children Education Allowance Clause 3",
+        "text": "The monthly fixed amount for reimbursement of Children Education Allowance is Rs. 2,250 per child."
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 136,
+        "section": "Allowances & Benefits",
+        "clause": "Children Education Allowance Clause 5",
+        "text": "The reimbursement of Children Education Allowance for Divyaang children of employees shall be payable at the double the normal rates of CEA prescribed above in clause (b) i.e. Rs. 4500/- per month (fixed)."
+      }
+    ],
+    "category": "multi-section",
+    "difficulty": "hard",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  },
+  {
+    "id": "q_060",
+    "parent_id": null,
+    "question": "Compare the child-count restrictions for pregnancy maternity leave, paternity leave, child-adoption leave, and commuted leave on adoption. Does the same restriction apply to miscarriage/abortion leave?",
+    "ground_truth": "Pregnancy maternity leave, paternity leave, and child-adoption leave require fewer than two surviving children. The adoption-related commuted-leave provision also requires a female employee with fewer than two living children adopting a child under one year. Miscarriage/abortion maternity leave is admissible irrespective of the number of surviving children.",
+    "required_facts": [
+      "Pregnancy maternity leave requires fewer than two surviving children",
+      "Paternity leave requires fewer than two surviving children",
+      "Child-adoption leave requires fewer than two surviving children",
+      "Adoption-related commuted leave requires a female employee with fewer than two living children adopting a child under one year",
+      "Miscarriage/abortion maternity leave applies irrespective of the number of surviving children"
+    ],
+    "reference_contexts": [
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 83,
+        "section": "Leave",
+        "clause": "5.6.1.1",
+        "text": "Pregnancy: 180 days. - Admissible only to employees with less than two surviving children."
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 83,
+        "section": "Leave",
+        "clause": "5.6.1.2",
+        "text": "Miscarriage/abortion (induced or otherwise): Total of 45 days in the entire service. Admissible irrespective of number of surviving children."
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 83,
+        "section": "Leave",
+        "clause": "5.7.1",
+        "text": "A male Government servant with less than two surviving children, may be granted Paternity Leave for a period of 15 days, during the confinement of his wife for childbirth, i.e., up to 15 days before, or up to six months from the date of delivery of the child."
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 84,
+        "section": "Leave",
+        "clause": "5.8.1",
+        "text": "A female employee, with fewer than two surviving children, on valid adoption of a child below the age of one year may be granted child adoption leave, by an authority competent to grant leave, for 180 days immediately after the date of adoption."
+      },
+      {
+        "doc_name": "IIMA_2023_HR_Policy",
+        "pdf_page": 81,
+        "section": "Commuted Leave",
+        "clause": "5.4.4",
+        "text": "5.4.4 Commuted leave up to a maximum of 60 days can be granted without a medical certificate to a female employee with less than two living children, on the adoption of a child less than one-year-old."
+      }
+    ],
+    "category": "multi-section",
+    "difficulty": "hard",
+    "doc_name": "IIMA_2023_HR_Policy",
+    "expected_behavior": "answer",
+    "conversation_group": null,
+    "turn_order": 1,
+    "expected_standalone_question": null
+  }
+]

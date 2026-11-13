@@ -1,0 +1,98 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    name: Offline tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      build_images: ${{ steps.changes.outputs.build_images }}
+    env:
+      GROQ_API_KEY: ci-placeholder-not-a-real-key
+      DB_PATH: ${{ runner.temp }}/veritasrag-ci.db
+      LANGSMITH_TRACING: "false"
+      LANGSMITH_TRACING_V2: "false"
+      LANGCHAIN_TRACING: "false"
+      LANGCHAIN_TRACING_V2: "false"
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Select Docker build checks
+        id: changes
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import subprocess
+
+          base = os.environ.get("BASE_SHA", "")
+          build = os.environ["EVENT_NAME"] == "workflow_dispatch" or not base or set(base) == {"0"}
+          if not build:
+              changed = subprocess.check_output(
+                  ["git", "diff", "--name-only", base, os.environ["HEAD_SHA"]],
+                  text=True,
+              ).splitlines()
+              build_inputs = {
+                  "Dockerfile.api", "Dockerfile.ui", ".dockerignore",
+                  "docker-compose.yml", "requirements.txt", "requirements-ui.txt",
+              }
+              build = any(path in build_inputs or path.startswith(".github/workflows/") for path in changed)
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write(f"build_images={str(build).lower()}\n")
+          PY
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install project dependencies
+        run: |
+          python -m pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+          python -m pip check
+
+      - name: Run unit and local integration tests
+        run: python -m pytest tests/unit tests/integration
+
+  docker:
+    name: Build ${{ matrix.dockerfile }}
+    needs: tests
+    if: needs.tests.outputs.build_images == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        dockerfile: [Dockerfile.api, Dockerfile.ui]
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Build image without publishing
+        run: docker build --file "${{ matrix.dockerfile }}" --tag veritasrag-ci:check .

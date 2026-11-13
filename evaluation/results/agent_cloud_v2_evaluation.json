@@ -1,0 +1,2379 @@
+{
+  "meta": {
+    "inference_hash": "cbf4ea93a2e652d10eb2ef411074c65dd0795cb73218c980f2d2c693f1082b56",
+    "selected_ids": [
+      "q_006",
+      "q_007",
+      "q_014",
+      "q_016",
+      "q_018",
+      "q_023",
+      "q_026",
+      "q_037",
+      "q_041",
+      "q_048",
+      "q_053",
+      "q_054",
+      "q_055",
+      "q_057",
+      "q_059",
+      "q_060"
+    ],
+    "judge_model": "openai/gpt-oss-120b",
+    "ragas_version": "0.2.6",
+    "metrics": [
+      "context_precision",
+      "context_recall",
+      "factual_correctness",
+      "faithfulness",
+      "required_fact_coverage"
+    ],
+    "judge_max_tokens": 4096,
+    "cloud_rpm": 60,
+    "cloud_tpm": 100000,
+    "evaluator_hash": "29e528919a070d9aec2ab381c334bede77f49419c8892e741c30b571e5765e2c902f560e65ba7dc63b3a3211a185433f2d9a04d5170413482e46af311286b97f",
+    "pii_screening": false,
+    "citation_markers_removed": true,
+    "faithfulness_context": "exact generation evidence",
+    "required_fact_coverage": "RAGAS context recall with required facts as reference and answer as context"
+  },
+  "source_config": {
+    "dataset_hash": "99bd943f00e33a20081aca9eeed3fc2dab4591f2bb0a0adf44043e7828943b4c",
+    "config": {
+      "name": "agent_cloud_rewrite_no_cache",
+      "description": "Cloud rewrite, semantic cache bypassed, selected agent questions",
+      "rewrite_backend": "cloud",
+      "mode": "agent"
+    },
+    "selected_ids": [
+      "q_006",
+      "q_007",
+      "q_014",
+      "q_016",
+      "q_018",
+      "q_023",
+      "q_026",
+      "q_037",
+      "q_041",
+      "q_048",
+      "q_053",
+      "q_054",
+      "q_055",
+      "q_057",
+      "q_059",
+      "q_060"
+    ],
+    "execution_ids": [
+      "q_022",
+      "q_023",
+      "q_006",
+      "q_007",
+      "q_014",
+      "q_016",
+      "q_018",
+      "q_026",
+      "q_037",
+      "q_041",
+      "q_048",
+      "q_053",
+      "q_054",
+      "q_055",
+      "q_057",
+      "q_059",
+      "q_060"
+    ],
+    "generation_model": "openai/gpt-oss-120b",
+    "rewrite_model": "openai/gpt-oss-120b",
+    "local_model": "llama3.1:8b",
+    "planning_model": "openai/gpt-oss-120b",
+    "ollama_base_url": "http://host.docker.internal:11434",
+    "corpus_hash": "ef700685f30f6b2a639bbd7e38e40c64d5706f148c51e17e3e74e20c9c076cc4",
+    "bm25_hash": "93ca7ddace1577ef9cd6274378dbeb1d2bc2ffe1be0caff76f6864b5202ec1bc",
+    "source_hash": "42f0fd2cf717799a274d19ef2546667ed22a3a9dfe53ec870bff1d5ce795bb1b",
+    "cloud_rpm": 60,
+    "cloud_tpm": 100000,
+    "latency_note": "latency_ms and stage timings include pacing; use latency_excluding_throttle_ms for comparison",
+    "baseline_hash": "08cbdfc5a314215296e6c9c0d713083f359059629c38a5e919f228b3b52b95fd"
+  },
+  "source_counts": {
+    "n_total": 16,
+    "n_completed": 16,
+    "n_failed": 0,
+    "n_pending": 0
+  },
+  "created_at": "2026-11-11T06:21:47.035623+00:00",
+  "results": {
+    "q_023": {
+      "id": "q_023",
+      "question": "What is the deadline if no LTC advance was taken, and what happens if the deadline is missed?",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_match": 1,
+      "category": "comparison",
+      "difficulty": "easy",
+      "status": "complete",
+      "exclusion_reason": "",
+      "source_error": null,
+      "scores": {
+        "context_precision": {
+          "value": 0.9999999999,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1483,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1268,
+              "completion_tokens": 215,
+              "empty_output": false,
+              "response": {
+                "reason": "The context explicitly states that when no advance is taken, the claim must be submitted within three months from the completion of the return journey, and that failure to do so will result in forfeiture. This directly supports the answer.",
+                "verdict": 1
+              }
+            }
+          ]
+        },
+        "context_recall": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1461,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1154,
+              "completion_tokens": 307,
+              "empty_output": false
+            }
+          ]
+        },
+        "factual_correctness": {
+          "value": 0.8,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 4,
+          "judge_tokens": 4717,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 567,
+              "completion_tokens": 446,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 929,
+              "completion_tokens": 535,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 547,
+              "completion_tokens": 378,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 936,
+              "completion_tokens": 379,
+              "empty_output": false
+            }
+          ]
+        },
+        "faithfulness": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 3031,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 784,
+              "completion_tokens": 389,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1146,
+              "completion_tokens": 712,
+              "empty_output": false
+            }
+          ]
+        },
+        "required_fact_coverage": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1448,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 988,
+              "completion_tokens": 460,
+              "empty_output": false
+            }
+          ]
+        }
+      },
+      "route": "cloud",
+      "cloud_requests": 3,
+      "cloud_tokens": 2950,
+      "latency_ms": 8990,
+      "latency_excluding_throttle_ms": 8990,
+      "agent_search_calls": 0
+    },
+    "q_006": {
+      "id": "q_006",
+      "question": "Compare the annual Earned Leave and Half Pay Leave credit amounts and credit dates stated in the manual for administrative staff.",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_match": 1,
+      "category": "comparison",
+      "difficulty": "medium",
+      "status": "complete",
+      "exclusion_reason": "",
+      "source_error": null,
+      "scores": {
+        "context_precision": {
+          "value": 0.99999999995,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 3672,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1467,
+              "completion_tokens": 425,
+              "empty_output": false,
+              "response": {
+                "reason": "The context explicitly states that administrative staff are entitled to 30 days of Earned Leave, with 15 days credited on 1 January and 15 days on 1 July, directly supporting the Earned Leave portion of the answer. Although it does not mention Half Pay Leave, it provides evidence for at least one factual claim relevant to the question.",
+                "verdict": 1
+              }
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1452,
+              "completion_tokens": 328,
+              "empty_output": false,
+              "response": {
+                "reason": "The context explicitly states that Half Pay Leave is credited at the rate of 10 days on 1 January and 1 July each year, which directly supports the answer's claim about Half Pay Leave credit amounts and dates. This provides sufficient evidence for at least one factual part of the answer.",
+                "verdict": 1
+              }
+            }
+          ]
+        },
+        "context_recall": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 2182,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1723,
+              "completion_tokens": 459,
+              "empty_output": false
+            }
+          ]
+        },
+        "factual_correctness": {
+          "value": 0.93,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 4,
+          "judge_tokens": 6111,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 718,
+              "completion_tokens": 565,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1047,
+              "completion_tokens": 914,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 587,
+              "completion_tokens": 486,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1059,
+              "completion_tokens": 735,
+              "empty_output": false
+            }
+          ]
+        },
+        "faithfulness": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 4600,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 940,
+              "completion_tokens": 639,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1775,
+              "completion_tokens": 1246,
+              "empty_output": false
+            }
+          ]
+        },
+        "required_fact_coverage": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1575,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1090,
+              "completion_tokens": 485,
+              "empty_output": false
+            }
+          ]
+        }
+      },
+      "route": "cloud",
+      "cloud_requests": 2,
+      "cloud_tokens": 3573,
+      "latency_ms": 6936,
+      "latency_excluding_throttle_ms": 6936,
+      "agent_search_calls": 0
+    },
+    "q_007": {
+      "id": "q_007",
+      "question": "What is the ordinary deadline for submitting a written complaint to the ICC, and can the CMGI extend it?",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_match": 1,
+      "category": "multi-section",
+      "difficulty": "medium",
+      "status": "complete",
+      "exclusion_reason": "",
+      "source_error": null,
+      "scores": {
+        "context_precision": {
+          "value": 0.9999999999,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1694,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1360,
+              "completion_tokens": 334,
+              "empty_output": false,
+              "response": {
+                "reason": "The context explicitly states that a written complaint must be submitted to the ICC within three months of the incident (or of the last incident in a series) and that the CMGI may extend this deadline by up to three months in writing if circumstances prevented timely filing. This directly supports the factual claims in the reference answer.",
+                "verdict": 1
+              }
+            }
+          ]
+        },
+        "context_recall": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1651,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1246,
+              "completion_tokens": 405,
+              "empty_output": false
+            }
+          ]
+        },
+        "factual_correctness": {
+          "value": 0.67,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 4,
+          "judge_tokens": 5977,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 629,
+              "completion_tokens": 509,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 992,
+              "completion_tokens": 1110,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 573,
+              "completion_tokens": 490,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 996,
+              "completion_tokens": 678,
+              "empty_output": false
+            }
+          ]
+        },
+        "faithfulness": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 3273,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 847,
+              "completion_tokens": 498,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1235,
+              "completion_tokens": 693,
+              "empty_output": false
+            }
+          ]
+        },
+        "required_fact_coverage": {
+          "value": 0.6666666666666666,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1565,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1036,
+              "completion_tokens": 529,
+              "empty_output": false
+            }
+          ]
+        }
+      },
+      "route": "cloud",
+      "cloud_requests": 4,
+      "cloud_tokens": 8427,
+      "latency_ms": 11421,
+      "latency_excluding_throttle_ms": 11421,
+      "agent_search_calls": 2
+    },
+    "q_014": {
+      "id": "q_014",
+      "question": "What are the per-occasion and career limits for Earned Leave encashment while availing LTC, and how do the LTC claim deadlines differ depending on whether an advance was taken?",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_match": 1,
+      "category": "multi-section",
+      "difficulty": "hard",
+      "status": "complete",
+      "exclusion_reason": "",
+      "source_error": null,
+      "scores": {
+        "context_precision": {
+          "value": 0.99999999995,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 3825,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1400,
+              "completion_tokens": 459,
+              "empty_output": false,
+              "response": {
+                "reason": "The context explicitly states that Earned Leave encashment while availing LTC is limited to 10 days on one occasion and 60 days in the entire career, directly supporting that part of the answer. Although the passage does not address the LTC claim deadlines with or without an advance, the requirement is satisfied by providing evidence for at least one factual component of the answer.",
+                "verdict": 1
+              }
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1316,
+              "completion_tokens": 650,
+              "empty_output": false,
+              "response": {
+                "reason": "The passage contains statements s) and t) that directly specify the LTC claim deadlines: when an advance is taken, the claim must be settled within one month of the return journey, and when no advance is taken, the claim must be submitted within three months of the return journey, otherwise forfeited. This directly supports the answer's claim‑deadline information, even though it does not address the Earned Leave encashment limits. Since at least one factual component is supported, the passage is useful.",
+                "verdict": 1
+              }
+            }
+          ]
+        },
+        "context_recall": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 2129,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1494,
+              "completion_tokens": 635,
+              "empty_output": false
+            }
+          ]
+        },
+        "factual_correctness": {
+          "value": 0.89,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 4,
+          "judge_tokens": 5726,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 669,
+              "completion_tokens": 526,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1006,
+              "completion_tokens": 558,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 614,
+              "completion_tokens": 585,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1051,
+              "completion_tokens": 717,
+              "empty_output": false
+            }
+          ]
+        },
+        "faithfulness": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 4036,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 908,
+              "completion_tokens": 787,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1456,
+              "completion_tokens": 885,
+              "empty_output": false
+            }
+          ]
+        },
+        "required_fact_coverage": {
+          "value": 0.8,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1682,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1101,
+              "completion_tokens": 581,
+              "empty_output": false
+            }
+          ]
+        }
+      },
+      "route": "cloud",
+      "cloud_requests": 2,
+      "cloud_tokens": 3278,
+      "latency_ms": 6510,
+      "latency_excluding_throttle_ms": 6510,
+      "agent_search_calls": 0
+    },
+    "q_016": {
+      "id": "q_016",
+      "question": "For Faculty on domestic official travel, what hotel and food amounts are listed for bill-supported daily allowance, and what is the without-bills daily allowance limit and its basic claim condition?",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_match": 1,
+      "category": "multi-section",
+      "difficulty": "hard",
+      "status": "complete",
+      "exclusion_reason": "",
+      "source_error": null,
+      "scores": {
+        "context_precision": {
+          "value": 0.99999999995,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 3719,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1447,
+              "completion_tokens": 384,
+              "empty_output": false,
+              "response": {
+                "reason": "The provided context includes a table for Faculty showing hotel accommodation of Rs. 10,000 and food of Rs. 2,500 per day (total Rs. 12,500) for bill-supported claims, and also lists a Rs. 2,500 rate for daily allowance without actual bills, accompanied by a footnote stating that this amount is the upper limit, must be certified and claimed, and requires no bills. This directly supports the factual statements in the answer.",
+                "verdict": 1
+              }
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1301,
+              "completion_tokens": 587,
+              "empty_output": false,
+              "response": {
+                "reason": "The context states that daily allowance without bills/receipts is admissible only if there is no claim for actual hotel or food, directly supporting the answer's claim about the basic condition for the without-bills allowance. Although the context does not provide the specific monetary amounts, it does provide direct evidence for at least one factual part of the answer.",
+                "verdict": 1
+              }
+            }
+          ]
+        },
+        "context_recall": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 2158,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1509,
+              "completion_tokens": 649,
+              "empty_output": false
+            }
+          ]
+        },
+        "factual_correctness": {
+          "value": 0.73,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 4,
+          "judge_tokens": 6320,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 675,
+              "completion_tokens": 383,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1027,
+              "completion_tokens": 705,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 647,
+              "completion_tokens": 578,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1055,
+              "completion_tokens": 1250,
+              "empty_output": false
+            }
+          ]
+        },
+        "faithfulness": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 4168,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 913,
+              "completion_tokens": 472,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1464,
+              "completion_tokens": 1319,
+              "empty_output": false
+            }
+          ]
+        },
+        "required_fact_coverage": {
+          "value": 0.6666666666666666,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 2155,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1105,
+              "completion_tokens": 1050,
+              "empty_output": false
+            }
+          ]
+        }
+      },
+      "route": "cloud",
+      "cloud_requests": 2,
+      "cloud_tokens": 3707,
+      "latency_ms": 7401,
+      "latency_excluding_throttle_ms": 7401,
+      "agent_search_calls": 0
+    },
+    "q_018": {
+      "id": "q_018",
+      "question": "Compare Faculty air-travel class entitlement for domestic official duty and international journeys of six hours or more, including the booking requirements attached to the international entitlement.",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_match": 1,
+      "category": "comparison",
+      "difficulty": "medium",
+      "status": "complete",
+      "exclusion_reason": "",
+      "source_error": null,
+      "scores": {
+        "context_precision": {
+          "value": 0.9999999999,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1807,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1441,
+              "completion_tokens": 366,
+              "empty_output": false,
+              "response": {
+                "reason": "The context explicitly states that for air travel less than 6 hours (domestic official duty) the class is Economy Class, and for air travel of 6 hours or more the entitlement for faculty is Business Class, with the requirement that tickets be booked at least one month in advance and routed through the Dean (Faculty). This directly supports the factual claims in the answer.",
+                "verdict": 1
+              }
+            }
+          ]
+        },
+        "context_recall": {
+          "value": 0.5,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1882,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1327,
+              "completion_tokens": 555,
+              "empty_output": false
+            }
+          ]
+        },
+        "factual_correctness": {
+          "value": 0.67,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 4,
+          "judge_tokens": 5047,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 605,
+              "completion_tokens": 558,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 960,
+              "completion_tokens": 500,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 569,
+              "completion_tokens": 398,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 972,
+              "completion_tokens": 485,
+              "empty_output": false
+            }
+          ]
+        },
+        "faithfulness": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 2885,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 781,
+              "completion_tokens": 288,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1268,
+              "completion_tokens": 548,
+              "empty_output": false
+            }
+          ]
+        },
+        "required_fact_coverage": {
+          "value": 0.75,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1594,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1040,
+              "completion_tokens": 554,
+              "empty_output": false
+            }
+          ]
+        }
+      },
+      "route": "cloud",
+      "cloud_requests": 4,
+      "cloud_tokens": 9045,
+      "latency_ms": 15887,
+      "latency_excluding_throttle_ms": 15887,
+      "agent_search_calls": 2
+    },
+    "q_026": {
+      "id": "q_026",
+      "question": "Distinguish the annual Half Pay Leave credit rule from the eligibility, duration and advance-notice conditions for Extraordinary Leave.",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_match": 1,
+      "category": "comparison",
+      "difficulty": "hard",
+      "status": "complete",
+      "exclusion_reason": "",
+      "source_error": null,
+      "scores": {
+        "context_precision": {
+          "value": 0.99999999995,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 3,
+          "judge_tokens": 5795,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1479,
+              "completion_tokens": 381,
+              "empty_output": false,
+              "response": {
+                "reason": "The provided context explicitly states that half pay leave is credited in advance at the rate of 10 days on 1 January and 1 July each year, directly supporting the corresponding factual claim in the answer. This makes the passage useful for answering the question.",
+                "verdict": 1
+              }
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1497,
+              "completion_tokens": 623,
+              "empty_output": false,
+              "response": {
+                "reason": "The passage provides explicit statements about Extraordinary Leave: maximum one year duration (5.5.4, 5.5.8), eligibility limited to confirmed administrative staff with at least eight years of service (5.5.6), and a requirement of three months' advance notice (5.5.9). These directly support the answer's claims about the eligibility, duration, and notice conditions for Extraordinary Leave. Although the passage does not mention Half Pay Leave, supporting any one requested part is sufficient, so the context is useful.",
+                "verdict": 1
+              }
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1318,
+              "completion_tokens": 497,
+              "empty_output": false,
+              "response": {
+                "reason": "The provided context discusses Earned Leave credit rates and application timing, but it does not mention Half Pay Leave credit dates (10 days on 1 January and 1 July) nor any details about Extraordinary Leave eligibility, duration, or advance-notice requirements. Therefore it offers no direct evidence supporting any part of the reference answer.",
+                "verdict": 0
+              }
+            }
+          ]
+        },
+        "context_recall": {
+          "value": 0.6666666666666666,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 3052,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1961,
+              "completion_tokens": 1091,
+              "empty_output": false
+            }
+          ]
+        },
+        "factual_correctness": {
+          "value": 0.67,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 4,
+          "judge_tokens": 7068,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 798,
+              "completion_tokens": 949,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1082,
+              "completion_tokens": 814,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 643,
+              "completion_tokens": 747,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1128,
+              "completion_tokens": 907,
+              "empty_output": false
+            }
+          ]
+        },
+        "faithfulness": {
+          "value": 0.8888888888888888,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 6014,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1027,
+              "completion_tokens": 841,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 2021,
+              "completion_tokens": 2125,
+              "empty_output": false
+            }
+          ]
+        },
+        "required_fact_coverage": {
+          "value": 0.8,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1971,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1158,
+              "completion_tokens": 813,
+              "empty_output": false
+            }
+          ]
+        }
+      },
+      "route": "cloud",
+      "cloud_requests": 2,
+      "cloud_tokens": 4061,
+      "latency_ms": 9957,
+      "latency_excluding_throttle_ms": 9957,
+      "agent_search_calls": 0
+    },
+    "q_037": {
+      "id": "q_037",
+      "question": "What rules apply to hosting guests in an allotted campus house for more than three months and to retaining that house during leave exceeding one year?",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_match": 1,
+      "category": "multi-section",
+      "difficulty": "medium",
+      "status": "complete",
+      "exclusion_reason": "",
+      "source_error": null,
+      "scores": {
+        "context_precision": {
+          "value": 0.9999999999,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 3,
+          "judge_tokens": 5538,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1436,
+              "completion_tokens": 383,
+              "empty_output": false,
+              "response": {
+                "reason": "The context contains Rule 15 which states that an allottee may accommodate guests for up to three months, and that any stay longer than three months requires specific approval of the Director. This directly supports the first factual claim in the answer. Although the passage does not address the rule about retaining the house during leave exceeding one year, the presence of evidence for at least one part of the answer satisfies the requirement.",
+                "verdict": 1
+              }
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1462,
+              "completion_tokens": 295,
+              "empty_output": false,
+              "response": {
+                "reason": "The provided context only details rules about Extraordinary Leave without pay, such as maximum duration of one year, eligibility, notice period, and termination upon non‑return. It does not contain any information about rules for hosting guests in an allotted campus house, director approval for stays beyond three months, or requirements to surrender the house during leave exceeding one year. Therefore it does not support any factual part of the reference answer.",
+                "verdict": 0
+              }
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1441,
+              "completion_tokens": 521,
+              "empty_output": false,
+              "response": {
+                "reason": "The provided context discusses rules for retaining a campus house after retirement, such as a maximum retention of six months and the Director's discretion, but it does not mention any policy about guests staying beyond three months or about surrendering the house when an employee takes leave exceeding one year. Therefore it does not provide direct evidence for the factual statements in the answer.",
+                "verdict": 0
+              }
+            }
+          ]
+        },
+        "context_recall": {
+          "value": 0.5,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 2548,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 2076,
+              "completion_tokens": 472,
+              "empty_output": false
+            }
+          ]
+        },
+        "factual_correctness": {
+          "value": 0.67,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 4,
+          "judge_tokens": 5085,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 565,
+              "completion_tokens": 371,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 931,
+              "completion_tokens": 750,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 563,
+              "completion_tokens": 381,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 944,
+              "completion_tokens": 580,
+              "empty_output": false
+            }
+          ]
+        },
+        "faithfulness": {
+          "value": 0.5,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 3568,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 742,
+              "completion_tokens": 444,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1998,
+              "completion_tokens": 384,
+              "empty_output": false
+            }
+          ]
+        },
+        "required_fact_coverage": {
+          "value": 0.3333333333333333,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1593,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1004,
+              "completion_tokens": 589,
+              "empty_output": false
+            }
+          ]
+        }
+      },
+      "route": "cloud",
+      "cloud_requests": 4,
+      "cloud_tokens": 9092,
+      "latency_ms": 21551,
+      "latency_excluding_throttle_ms": 21551,
+      "agent_search_calls": 2
+    },
+    "q_041": {
+      "id": "q_041",
+      "question": "At retirement, when are gratuity and leave salary released if an Institute house was allotted, and can an employee keep a reimbursed mobile handset purchased less than three years earlier?",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_match": 1,
+      "category": "multi-section",
+      "difficulty": "hard",
+      "status": "complete",
+      "exclusion_reason": "",
+      "source_error": null,
+      "scores": {
+        "context_precision": {
+          "value": 0.99999999995,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 3459,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1460,
+              "completion_tokens": 420,
+              "empty_output": false,
+              "response": {
+                "reason": "The context explicitly states that retirement benefits such as gratuity and leave salary are paid only after the employee vacates the Institute house, and that any overstay charges will be recovered from retirement dues. This directly supports the first factual claim in the answer. No evidence about the mobile handset is present, but supporting any one part is sufficient.",
+                "verdict": 1
+              }
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1218,
+              "completion_tokens": 361,
+              "empty_output": false,
+              "response": {
+                "reason": "The passage states that on retirement the employee can keep the mobile phone even if three years are not completed, with a recovery amount applied. This directly supports the answer's claim that the employee may keep the handset before three years have elapsed, with reimbursement recovery.",
+                "verdict": 1
+              }
+            }
+          ]
+        },
+        "context_recall": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1946,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1471,
+              "completion_tokens": 475,
+              "empty_output": false
+            }
+          ]
+        },
+        "factual_correctness": {
+          "value": 0.75,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 4,
+          "judge_tokens": 5747,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 625,
+              "completion_tokens": 515,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1000,
+              "completion_tokens": 748,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 585,
+              "completion_tokens": 473,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 983,
+              "completion_tokens": 818,
+              "empty_output": false
+            }
+          ]
+        },
+        "faithfulness": {
+          "value": 0.8,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 4340,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 856,
+              "completion_tokens": 831,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1467,
+              "completion_tokens": 1186,
+              "empty_output": false
+            }
+          ]
+        },
+        "required_fact_coverage": {
+          "value": 0.75,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1699,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1052,
+              "completion_tokens": 647,
+              "empty_output": false
+            }
+          ]
+        }
+      },
+      "route": "cloud",
+      "cloud_requests": 3,
+      "cloud_tokens": 5567,
+      "latency_ms": 11644,
+      "latency_excluding_throttle_ms": 11644,
+      "agent_search_calls": 1
+    },
+    "q_048": {
+      "id": "q_048",
+      "question": "What desired timeframe is stated for the initial grievance process, and what overall target is stated for dealing with a grievance?",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_match": 1,
+      "category": "multi-section",
+      "difficulty": "medium",
+      "status": "complete",
+      "exclusion_reason": "",
+      "source_error": null,
+      "scores": {
+        "context_precision": {
+          "value": 0.9999999999,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1626,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1199,
+              "completion_tokens": 427,
+              "empty_output": false,
+              "response": {
+                "reason": "The context contains the sentence \"As far as possible, the grievance would be dealt with within three months,\" which directly supports the answer's claim that the overall target for dealing with a grievance is within three months. This provides direct evidence for at least one factual part of the reference answer.",
+                "verdict": 1
+              }
+            }
+          ]
+        },
+        "context_recall": {
+          "value": 0.5,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1609,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1085,
+              "completion_tokens": 524,
+              "empty_output": false
+            }
+          ]
+        },
+        "factual_correctness": {
+          "value": 0.5,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 4,
+          "judge_tokens": 4485,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 559,
+              "completion_tokens": 260,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 920,
+              "completion_tokens": 363,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 557,
+              "completion_tokens": 429,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 928,
+              "completion_tokens": 469,
+              "empty_output": false
+            }
+          ]
+        },
+        "faithfulness": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 3267,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 778,
+              "completion_tokens": 401,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1050,
+              "completion_tokens": 1038,
+              "empty_output": false
+            }
+          ]
+        },
+        "required_fact_coverage": {
+          "value": 0.5,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1323,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 978,
+              "completion_tokens": 345,
+              "empty_output": false
+            }
+          ]
+        }
+      },
+      "route": "cloud",
+      "cloud_requests": 2,
+      "cloud_tokens": 2452,
+      "latency_ms": 6531,
+      "latency_excluding_throttle_ms": 6531,
+      "agent_search_calls": 0
+    },
+    "q_053": {
+      "id": "q_053",
+      "question": "How do maternity-leave duration and the surviving-children eligibility condition differ between pregnancy and miscarriage/abortion at IIMA?",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_match": 1,
+      "category": "comparison",
+      "difficulty": "medium",
+      "status": "complete",
+      "exclusion_reason": "",
+      "source_error": null,
+      "scores": {
+        "context_precision": {
+          "value": 0.9999999999,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1728,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1452,
+              "completion_tokens": 276,
+              "empty_output": false,
+              "response": {
+                "reason": "The context explicitly states that for pregnancy, maternity leave is 180 days and is admissible only to employees with less than two surviving children, and that for miscarriage/abortion, the total leave is 45 days in the entire service and is admissible irrespective of the number of surviving children. These statements directly support the factual claims in the reference answer.",
+                "verdict": 1
+              }
+            }
+          ]
+        },
+        "context_recall": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1769,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1338,
+              "completion_tokens": 431,
+              "empty_output": false
+            }
+          ]
+        },
+        "factual_correctness": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 4,
+          "judge_tokens": 4911,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 603,
+              "completion_tokens": 403,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 979,
+              "completion_tokens": 573,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 585,
+              "completion_tokens": 378,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 964,
+              "completion_tokens": 426,
+              "empty_output": false
+            }
+          ]
+        },
+        "faithfulness": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 3212,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 824,
+              "completion_tokens": 493,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1297,
+              "completion_tokens": 598,
+              "empty_output": false
+            }
+          ]
+        },
+        "required_fact_coverage": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1383,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1016,
+              "completion_tokens": 367,
+              "empty_output": false
+            }
+          ]
+        }
+      },
+      "route": "cloud",
+      "cloud_requests": 2,
+      "cloud_tokens": 2725,
+      "latency_ms": 6034,
+      "latency_excluding_throttle_ms": 6034,
+      "agent_search_calls": 0
+    },
+    "q_054": {
+      "id": "q_054",
+      "question": "What is the difference in composition and coverage between the SEDC and OEDC at IIMA?",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_match": 1,
+      "category": "comparison",
+      "difficulty": "medium",
+      "status": "complete",
+      "exclusion_reason": "",
+      "source_error": null,
+      "scores": {
+        "context_precision": {
+          "value": 0.49999999995,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 4,
+          "judge_tokens": 6231,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1162,
+              "completion_tokens": 345,
+              "empty_output": false,
+              "response": {
+                "reason": "The provided context only states that performance evaluation forms are submitted to the SEDC or OEDC and that their recommendations are implemented. It does not contain any information about the number of members in each committee, the employee levels they cover, or that they are headed by a Chairperson. Therefore it does not support any factual part of the reference answer.",
+                "verdict": 0
+              }
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1162,
+              "completion_tokens": 422,
+              "empty_output": false,
+              "response": {
+                "reason": "The passage explicitly states that the Officers’ Evaluation and Development Committee (OEDC) is a three‑member committee, headed by a Chairperson, and that it makes decisions concerning Managers. This directly supports the answer's claim about the OEDC having three members and covering Managers. The passage does not mention the SEDC, but supporting any one factual part is sufficient.",
+                "verdict": 1
+              }
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1288,
+              "completion_tokens": 371,
+              "empty_output": false,
+              "response": {
+                "reason": "The provided context only describes the role of SEDC/OEDC in test agency selection and lists criteria for a SEDC merit list. It does not mention the number of members in either committee, the employee levels they cover, or that they are headed by a Chairperson. Therefore it does not provide direct evidence for any factual part of the answer.",
+                "verdict": 0
+              }
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1149,
+              "completion_tokens": 332,
+              "empty_output": false,
+              "response": {
+                "reason": "The provided context only states that the SEDC decides the amount of honorarium based on staff responsibilities. It does not mention the number of members in the SEDC or OEDC, the employee levels they cover, or any details about the OEDC. Therefore it does not provide direct evidence for any factual part of the reference answer.",
+                "verdict": 0
+              }
+            }
+          ]
+        },
+        "context_recall": {
+          "value": 0.3333333333333333,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 2060,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1454,
+              "completion_tokens": 606,
+              "empty_output": false
+            }
+          ]
+        },
+        "factual_correctness": {
+          "value": 0.36,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 4,
+          "judge_tokens": 6130,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 673,
+              "completion_tokens": 472,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1001,
+              "completion_tokens": 869,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 558,
+              "completion_tokens": 565,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1016,
+              "completion_tokens": 976,
+              "empty_output": false
+            }
+          ]
+        },
+        "faithfulness": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 4063,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 854,
+              "completion_tokens": 700,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1479,
+              "completion_tokens": 1030,
+              "empty_output": false
+            }
+          ]
+        },
+        "required_fact_coverage": {
+          "value": 0.3333333333333333,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1749,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1041,
+              "completion_tokens": 708,
+              "empty_output": false
+            }
+          ]
+        }
+      },
+      "route": "cloud",
+      "cloud_requests": 4,
+      "cloud_tokens": 9639,
+      "latency_ms": 27019,
+      "latency_excluding_throttle_ms": 27019,
+      "agent_search_calls": 2
+    },
+    "q_055": {
+      "id": "q_055",
+      "question": "How do domestic air and rail travel entitlements differ between Faculty and Below Supervisory Staff & AAs/RAs at IIMA?",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_match": 1,
+      "category": "comparison",
+      "difficulty": "medium",
+      "status": "complete",
+      "exclusion_reason": "",
+      "source_error": null,
+      "scores": {
+        "context_precision": {
+          "value": 0.9999999999,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1822,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1278,
+              "completion_tokens": 544,
+              "empty_output": false,
+              "response": {
+                "reason": "The provided passage contains a table that directly lists the travel entitlements: Faculty are assigned Economy Class for air travel and AC 1-class for rail; Below Supervisory staff have 'NA' for air travel and 'First class/ AC' for rail; Staff & AAs/RAs have '3-tier/ AC Chair Car' for rail. These entries directly support the factual statements in the answer.",
+                "verdict": 1
+              }
+            }
+          ]
+        },
+        "context_recall": {
+          "value": 0.5,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 2042,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1164,
+              "completion_tokens": 878,
+              "empty_output": false
+            }
+          ]
+        },
+        "factual_correctness": {
+          "value": 0.83,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 4,
+          "judge_tokens": 7074,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 667,
+              "completion_tokens": 534,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1000,
+              "completion_tokens": 1351,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 591,
+              "completion_tokens": 996,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1015,
+              "completion_tokens": 920,
+              "empty_output": false
+            }
+          ]
+        },
+        "faithfulness": {
+          "value": 0.75,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 4034,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 895,
+              "completion_tokens": 620,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1166,
+              "completion_tokens": 1353,
+              "empty_output": false
+            }
+          ]
+        },
+        "required_fact_coverage": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1574,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1050,
+              "completion_tokens": 524,
+              "empty_output": false
+            }
+          ]
+        }
+      },
+      "route": "cloud",
+      "cloud_requests": 3,
+      "cloud_tokens": 5630,
+      "latency_ms": 13350,
+      "latency_excluding_throttle_ms": 13350,
+      "agent_search_calls": 1
+    },
+    "q_057": {
+      "id": "q_057",
+      "question": "How does the CPF subscription rate differ between CPF subscribers and GPF subscribers at IIMA?",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_match": 1,
+      "category": "comparison",
+      "difficulty": "easy",
+      "status": "complete",
+      "exclusion_reason": "",
+      "source_error": null,
+      "scores": {
+        "context_precision": {
+          "value": 0.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 3261,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1195,
+              "completion_tokens": 336,
+              "empty_output": false,
+              "response": {
+                "reason": "The provided context only mentions monetary amounts (Rs. 10,000 for GPF and Rs. 4,500 for CPF) related to a deposit-linked insurance scheme and does not contain any information about subscription rates expressed as percentages (10% for CPF and 6% for GPF). Therefore it does not support the factual claim in the answer.",
+                "verdict": 0
+              }
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1437,
+              "completion_tokens": 293,
+              "empty_output": false,
+              "response": {
+                "reason": "The provided context discusses deposit-linked insurance scheme amounts and limits for GPF and CPF subscribers, but it does not mention the subscription rate percentages (10% for CPF and 6% for GPF). Therefore it does not provide direct evidence for the answer's claim about the subscription rates.",
+                "verdict": 0
+              }
+            }
+          ]
+        },
+        "context_recall": {
+          "value": 0.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1739,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1466,
+              "completion_tokens": 273,
+              "empty_output": false
+            }
+          ]
+        },
+        "factual_correctness": {
+          "value": 0.33,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 4,
+          "judge_tokens": 4879,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 672,
+              "completion_tokens": 603,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 974,
+              "completion_tokens": 579,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 532,
+              "completion_tokens": 323,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 973,
+              "completion_tokens": 223,
+              "empty_output": false
+            }
+          ]
+        },
+        "faithfulness": {
+          "value": 0.5,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 4138,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 853,
+              "completion_tokens": 539,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1492,
+              "completion_tokens": 1254,
+              "empty_output": false
+            }
+          ]
+        },
+        "required_fact_coverage": {
+          "value": 0.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1461,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1025,
+              "completion_tokens": 436,
+              "empty_output": false
+            }
+          ]
+        }
+      },
+      "route": "cloud",
+      "cloud_requests": 4,
+      "cloud_tokens": 8011,
+      "latency_ms": 18654,
+      "latency_excluding_throttle_ms": 18654,
+      "agent_search_calls": 2
+    },
+    "q_059": {
+      "id": "q_059",
+      "question": "What handset and monthly mobile-usage limits are listed for Managers, and what base monthly Children Education Allowance amounts are listed for other children and Divyaang children?",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_match": 1,
+      "category": "multi-section",
+      "difficulty": "hard",
+      "status": "complete",
+      "exclusion_reason": "",
+      "source_error": null,
+      "scores": {
+        "context_precision": {
+          "value": 0.99999999995,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 3843,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1460,
+              "completion_tokens": 450,
+              "empty_output": false,
+              "response": {
+                "reason": "The provided context contains a table that lists the mobile phone purchase eligibility for Managers as up to Rs. 15,000 and the monthly usage limit as up to Rs. 500 (excluding tax). This directly supports the first factual claim in the answer. Although the passage does not mention Children Education Allowance amounts, the question is multi-part and evidence for any one part is sufficient, so the passage is considered useful.",
+                "verdict": 1
+              }
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1476,
+              "completion_tokens": 457,
+              "empty_output": false,
+              "response": {
+                "reason": "The provided context explicitly states that the monthly fixed Children Education Allowance is Rs. 2,250 per child and that Divyaang children receive double the rate, i.e., Rs. 4,500 per month. These figures directly support the corresponding part of the answer. Although the passage does not mention handset or mobile‑usage limits for Managers, supporting any one requested factual element is sufficient.",
+                "verdict": 1
+              }
+            }
+          ]
+        },
+        "context_recall": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 2251,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1716,
+              "completion_tokens": 535,
+              "empty_output": false
+            }
+          ]
+        },
+        "factual_correctness": {
+          "value": 0.89,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 4,
+          "judge_tokens": 5807,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 644,
+              "completion_tokens": 487,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1004,
+              "completion_tokens": 603,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 615,
+              "completion_tokens": 513,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1031,
+              "completion_tokens": 910,
+              "empty_output": false
+            }
+          ]
+        },
+        "faithfulness": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 4112,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 876,
+              "completion_tokens": 701,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1682,
+              "completion_tokens": 853,
+              "empty_output": false
+            }
+          ]
+        },
+        "required_fact_coverage": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 1876,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1076,
+              "completion_tokens": 800,
+              "empty_output": false
+            }
+          ]
+        }
+      },
+      "route": "cloud",
+      "cloud_requests": 4,
+      "cloud_tokens": 10174,
+      "latency_ms": 18360,
+      "latency_excluding_throttle_ms": 18360,
+      "agent_search_calls": 2
+    },
+    "q_060": {
+      "id": "q_060",
+      "question": "Compare the child-count restrictions for pregnancy maternity leave, paternity leave, child-adoption leave, and commuted leave on adoption. Does the same restriction apply to miscarriage/abortion leave?",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_match": 1,
+      "category": "multi-section",
+      "difficulty": "hard",
+      "status": "complete",
+      "exclusion_reason": "",
+      "source_error": null,
+      "scores": {
+        "context_precision": {
+          "value": 0.999999999975,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 4,
+          "judge_tokens": 7304,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1481,
+              "completion_tokens": 507,
+              "empty_output": false,
+              "response": {
+                "reason": "The context explicitly states that pregnancy maternity leave is admissible only to employees with less than two surviving children, and that miscarriage/abortion leave is admissible irrespective of the number of surviving children. These statements directly support parts of the reference answer, providing factual evidence for the restrictions on pregnancy maternity leave and miscarriage/abortion leave.",
+                "verdict": 1
+              }
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1395,
+              "completion_tokens": 293,
+              "empty_output": false,
+              "response": {
+                "reason": "The context states that a male government servant with less than two surviving children may be granted paternity leave, directly supporting the answer's claim that paternity leave requires fewer than two surviving children. This provides direct evidence for at least one factual part of the answer.",
+                "verdict": 1
+              }
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1358,
+              "completion_tokens": 389,
+              "empty_output": false,
+              "response": {
+                "reason": "The passage explicitly states that a female employee with fewer than two surviving children may be granted child adoption leave, directly supporting the answer's claim that child-adoption leave (and the related commuted-leave provision) requires fewer than two living children. This provides direct evidence for at least one factual component of the answer.",
+                "verdict": 1
+              }
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1463,
+              "completion_tokens": 418,
+              "empty_output": false,
+              "response": {
+                "reason": "The context includes clause 5.4.4 stating that commuted leave for adoption can be granted to a female employee with less than two living children, directly supporting the answer's claim about the child-count restriction for adoption-related commuted leave. This provides direct evidence for at least one factual component of the answer.",
+                "verdict": 1
+              }
+            }
+          ]
+        },
+        "context_recall": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 2975,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 2246,
+              "completion_tokens": 729,
+              "empty_output": false
+            }
+          ]
+        },
+        "factual_correctness": {
+          "value": 0.73,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 4,
+          "judge_tokens": 6265,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 712,
+              "completion_tokens": 520,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1016,
+              "completion_tokens": 794,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 620,
+              "completion_tokens": 523,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1068,
+              "completion_tokens": 1012,
+              "empty_output": false
+            }
+          ]
+        },
+        "faithfulness": {
+          "value": 1.0,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 2,
+          "judge_tokens": 5038,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 955,
+              "completion_tokens": 895,
+              "empty_output": false
+            },
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 2223,
+              "completion_tokens": 965,
+              "empty_output": false
+            }
+          ]
+        },
+        "required_fact_coverage": {
+          "value": 0.8,
+          "status": "scored",
+          "reason": "",
+          "judge_requests": 1,
+          "judge_tokens": 2033,
+          "judge_failed_attempts": 0,
+          "judge_diagnostics": [
+            {
+              "finish_reason": "stop",
+              "prompt_tokens": 1115,
+              "completion_tokens": 918,
+              "empty_output": false
+            }
+          ]
+        }
+      },
+      "route": "cloud",
+      "cloud_requests": 4,
+      "cloud_tokens": 10944,
+      "latency_ms": 22220,
+      "latency_excluding_throttle_ms": 22220,
+      "agent_search_calls": 2
+    }
+  },
+  "summary": {
+    "n_total": 16,
+    "statuses": {
+      "complete": 16
+    },
+    "behavior_match": {
+      "answer": {
+        "n": 16,
+        "rate": 1
+      },
+      "refuse": {
+        "n": 0,
+        "rate": null
+      },
+      "clarify": {
+        "n": 0,
+        "rate": null
+      }
+    },
+    "answerable_metrics": {
+      "context_precision": {
+        "mean": 0.9062,
+        "n_scored": 16,
+        "n_undefined": 0,
+        "n_errors": 0
+      },
+      "context_recall": {
+        "mean": 0.75,
+        "n_scored": 16,
+        "n_undefined": 0,
+        "n_errors": 0
+      },
+      "factual_correctness": {
+        "mean": 0.7137,
+        "n_scored": 16,
+        "n_undefined": 0,
+        "n_errors": 0
+      },
+      "faithfulness": {
+        "mean": 0.9024,
+        "n_scored": 16,
+        "n_undefined": 0,
+        "n_errors": 0
+      },
+      "required_fact_coverage": {
+        "mean": 0.7125,
+        "n_scored": 16,
+        "n_undefined": 0,
+        "n_errors": 0
+      }
+    },
+    "refusal_clarification_quality": {
+      "refuse": {
+        "n_cases": 0,
+        "n_scored": 0,
+        "mean": null
+      },
+      "clarify": {
+        "n_cases": 0,
+        "n_scored": 0,
+        "mean": null
+      }
+    }
+  }
+}

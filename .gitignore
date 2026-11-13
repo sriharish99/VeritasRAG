@@ -1,10 +1,34 @@
-﻿.env
-*.pyc
+# Credentials and local environment overrides
+.env
+.env.*
+!.env.example
+
+# Python environments and generated caches
+*.py[cod]
 __pycache__/
-logs/*.log
-logs/*.json
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+venv/
+.venv/
+env/
+
+# Runtime records, indexes, logs and model artifacts
+logs/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+data/bm25_index.pkl
+data/bm25_index.pkl.tmp
 qdrant_storage/
 finetuned_model/
-data/documents/*.pdf
-.pytest_cache/
-venv/
+
+# Build and operating-system artifacts
+build/
+dist/
+*.egg-info/
+.DS_Store
+Thumbs.db

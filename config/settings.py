@@ -1,43 +1,66 @@
+"""Environment-backed deployment settings and model selection."""
+
 from functools import lru_cache
+from typing import List
+
+from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
+    """Load constructor overrides, environment variables, .env values, then defaults.
+
+    Unknown settings are ignored, so misspelled environment keys do not configure
+    the application. Relative paths are resolved from the working directory.
+    """
+
     model_config = SettingsConfigDict(
         env_file=".env",
         env_file_encoding="utf-8",
         case_sensitive=False,
-        extra="ignore",        # ignore any .env keys not defined in this class
+        extra="ignore",
     )
 
-    """
-    Pydantic BaseSettings works like this.
-    The app starts -> Pydantic reads the .env file -> For each field in the .env file
-    If the field has a value use it,
-    else use the default defined below.
-    If default also does not exist show an error. The fields below with default values are already defined in .env
-    So the fields takes the value from .env
-    """
-    # LLM / API keys
+    # Required credential for cloud calls.
     groq_api_key: str
+
+    # Model identifiers can be overridden without changing application code.
+    # Replacement models must support the client interface and configured budgets.
+    groq_generation_model: str = "openai/gpt-oss-120b"
+    groq_rewrite_model: str = "openai/gpt-oss-120b"
+    ollama_model: str = "llama3.1:8b"
+
+    # Initial runtime choice; admin changes are process-local and reset on restart.
+    rewrite_backend_default: str = "cloud"  # "local" | "cloud"
+
+    # External tracing is optional and enabled only when credentials are supplied.
     langsmith_api_key: str = ""
     langsmith_project: str = "veritasrag"
 
-    # Service URLs
-    ollama_base_url: str = "http://host.docker.internal:11434"
-    qdrant_host: str = "qdrant-db"
+    # Native-development endpoints. Containers need network-reachable service/host
+    # addresses; localhost refers to the container itself.
+    ollama_base_url: str = "http://localhost:11434"
+    qdrant_host: str = "localhost"
     qdrant_port: int = 6333
 
-    # Feature flags
-    use_finetuned_embedding: bool = False
+    # Persist application state and the keyword index outside disposable containers.
+    db_path: str = "data/veritasrag.db"
+    bm25_index_path: str = "data/bm25_index.pkl"
+
+    # Approved contact names/emails exempted where callers apply the allowlist.
+    # Supply as a JSON list in the environment.
+    pii_contact_allowlist: List[str] = Field(default_factory=list)
+
+    # Allowed browser origins; restrict this list for a hosted deployment.
+    cors_origins: List[str] = Field(default_factory=lambda: ["*"])
 
     @property
     def qdrant_url(self) -> str:
+        """Build the vector-store endpoint from the configured host and port."""
         return f"http://{self.qdrant_host}:{self.qdrant_port}"
 
-"""
-The @lru_cache on get_settings() - the Settings object is created once and cached. Every module that calls get_settings() gets the same instance, not a new one per call. This is the standard FastAPI dependency injection pattern.
-"""
+
 @lru_cache
 def get_settings() -> Settings:
+    """Reuse settings within this process; restart to apply environment changes."""
     return Settings()

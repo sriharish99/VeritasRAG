@@ -1,0 +1,26 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# Build Python extensions and provide native file-type detection for ingestion.
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    gcc g++ file \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install CPU dependencies without retaining pip downloads. Validate package constraints.
+# Platform-specific Windows packages are excluded from the Linux image.
+COPY requirements.txt .
+RUN grep -v "pywin32" requirements.txt > requirements-linux.txt && \
+    pip install --no-cache-dir -r requirements-linux.txt \
+    --extra-index-url https://download.pytorch.org/whl/cpu && \
+    pip check
+
+# Runtime data, credentials and local environments are excluded by .dockerignore.
+COPY . .
+
+# Provide mount points; persistent data and logs are supplied by Compose.
+RUN mkdir -p data logs qdrant_storage
+
+EXPOSE 8000
+
+CMD ["python", "-m", "uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "1"]

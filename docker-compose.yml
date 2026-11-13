@@ -1,0 +1,102 @@
+services:
+  qdrant-db:
+    image: qdrant/qdrant:v1.20.0
+    container_name: veritasrag-qdrant
+    ports:
+      - "6333:6333"
+    volumes:
+      - ./qdrant_storage:/qdrant/storage
+    networks:
+      - veritasrag-network
+    healthcheck:
+      # Check readiness using the shell so the database image needs no HTTP utility.
+      test:
+        - CMD
+        - /bin/bash
+        - -ec
+        - >-
+          exec 3<>/dev/tcp/127.0.0.1/6333;
+          printf 'GET /readyz HTTP/1.1\r\nHost: localhost\r\nConnection: close\r\n\r\n' >&3;
+          IFS= read -r status <&3;
+          [[ "$$status" == "HTTP/1.1 200 "* ]]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 20s
+
+  fastapi-backend:
+    # Offline evaluation reuses this image and its installed dependencies.
+    image: veritasrag-backend:local
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    container_name: veritasrag-api
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      # Service DNS reaches the database; container localhost refers to the container itself.
+      - QDRANT_HOST=qdrant-db
+      # The local model service runs on the Windows host outside Docker.
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+    depends_on:
+      qdrant-db:
+        condition: service_healthy
+    volumes:
+      # Application records, indexes and logs survive container replacement.
+      - ./data:/app/data
+      - ./logs:/app/logs
+      # Model files are shared with evaluation and retained across image rebuilds.
+      - hf_cache:/root/.cache/huggingface
+    networks:
+      - veritasrag-network
+
+  evaluation:
+    # Opt-in commands use the backend image without starting another API server.
+    profiles: ["evaluation"]
+    image: veritasrag-backend:local
+    pull_policy: never
+    env_file:
+      - .env
+    environment:
+      - QDRANT_HOST=qdrant-db
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+    volumes:
+      # Keep evaluation inputs, checkpoints and reports on the host.
+      - ./evaluation:/app/evaluation
+      # Tests and their configuration are available without inclusion in the image.
+      - ./tests:/app/tests:ro
+      - ./pytest.ini:/app/pytest.ini:ro
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - hf_cache:/root/.cache/huggingface
+    networks:
+      - veritasrag-network
+    command: ["python", "evaluation/ragas_evaluator.py", "--help"]
+
+  streamlit-ui:
+    # The UI installs only its own dependencies and communicates through the API.
+    build:
+      context: .
+      dockerfile: Dockerfile.ui
+    container_name: veritasrag-ui
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    environment:
+      - FASTAPI_URL=http://fastapi-backend:8000
+    depends_on:
+      - fastapi-backend
+    volumes:
+      - ./logs:/app/logs:ro
+    networks:
+      - veritasrag-network
+
+networks:
+  veritasrag-network:
+    driver: bridge
+
+volumes:
+  hf_cache:

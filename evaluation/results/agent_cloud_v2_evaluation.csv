@@ -1,0 +1,17 @@
+id,status,expected_behavior,actual_behavior,behavior_match,route,latency_ms,latency_excluding_throttle_ms,cloud_tokens,context_precision,context_recall,factual_correctness,faithfulness,required_fact_coverage
+q_023,complete,answer,answer,1,cloud,8990,8990,2950,0.9999999999,1.0,0.8,1.0,1.0
+q_006,complete,answer,answer,1,cloud,6936,6936,3573,0.99999999995,1.0,0.93,1.0,1.0
+q_007,complete,answer,answer,1,cloud,11421,11421,8427,0.9999999999,1.0,0.67,1.0,0.6666666666666666
+q_014,complete,answer,answer,1,cloud,6510,6510,3278,0.99999999995,1.0,0.89,1.0,0.8
+q_016,complete,answer,answer,1,cloud,7401,7401,3707,0.99999999995,1.0,0.73,1.0,0.6666666666666666
+q_018,complete,answer,answer,1,cloud,15887,15887,9045,0.9999999999,0.5,0.67,1.0,0.75
+q_026,complete,answer,answer,1,cloud,9957,9957,4061,0.99999999995,0.6666666666666666,0.67,0.8888888888888888,0.8
+q_037,complete,answer,answer,1,cloud,21551,21551,9092,0.9999999999,0.5,0.67,0.5,0.3333333333333333
+q_041,complete,answer,answer,1,cloud,11644,11644,5567,0.99999999995,1.0,0.75,0.8,0.75
+q_048,complete,answer,answer,1,cloud,6531,6531,2452,0.9999999999,0.5,0.5,1.0,0.5
+q_053,complete,answer,answer,1,cloud,6034,6034,2725,0.9999999999,1.0,1.0,1.0,1.0
+q_054,complete,answer,answer,1,cloud,27019,27019,9639,0.49999999995,0.3333333333333333,0.36,1.0,0.3333333333333333
+q_055,complete,answer,answer,1,cloud,13350,13350,5630,0.9999999999,0.5,0.83,0.75,1.0
+q_057,complete,answer,answer,1,cloud,18654,18654,8011,0.0,0.0,0.33,0.5,0.0
+q_059,complete,answer,answer,1,cloud,18360,18360,10174,0.99999999995,1.0,0.89,1.0,1.0
+q_060,complete,answer,answer,1,cloud,22220,22220,10944,0.999999999975,1.0,0.73,1.0,0.8

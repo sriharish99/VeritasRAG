@@ -1,0 +1,134 @@
+{
+  "paired_ids": [
+    "q_006",
+    "q_007",
+    "q_014",
+    "q_016",
+    "q_018",
+    "q_023",
+    "q_026",
+    "q_037",
+    "q_041",
+    "q_048",
+    "q_053",
+    "q_054",
+    "q_055",
+    "q_057",
+    "q_059",
+    "q_060"
+  ],
+  "baseline_config": {
+    "name": "cloud_rewrite_no_cache",
+    "description": "Cloud rewrite, semantic cache bypassed, standard mode",
+    "rewrite_backend": "cloud",
+    "mode": "standard"
+  },
+  "candidate_config": {
+    "name": "agent_cloud_rewrite_no_cache",
+    "description": "Cloud rewrite, semantic cache bypassed, selected agent questions",
+    "rewrite_backend": "cloud",
+    "mode": "agent"
+  },
+  "baseline_only_ids": [
+    "q_001",
+    "q_002",
+    "q_003",
+    "q_004",
+    "q_005",
+    "q_008",
+    "q_009",
+    "q_010",
+    "q_011",
+    "q_012",
+    "q_013",
+    "q_015",
+    "q_017",
+    "q_019",
+    "q_020",
+    "q_021",
+    "q_022",
+    "q_024",
+    "q_025",
+    "q_027",
+    "q_028",
+    "q_029",
+    "q_030",
+    "q_031",
+    "q_032",
+    "q_033",
+    "q_034",
+    "q_035",
+    "q_036",
+    "q_038",
+    "q_039",
+    "q_040",
+    "q_042",
+    "q_043",
+    "q_044",
+    "q_045",
+    "q_046",
+    "q_047",
+    "q_049",
+    "q_050",
+    "q_051",
+    "q_052",
+    "q_056",
+    "q_058"
+  ],
+  "candidate_only_ids": [],
+  "baseline_statuses": {
+    "complete": 16
+  },
+  "candidate_statuses": {
+    "complete": 16
+  },
+  "quality": {
+    "context_precision": {
+      "n_pairs": 16,
+      "baseline_mean": 0.8513,
+      "candidate_mean": 0.9062,
+      "mean_delta": 0.0549
+    },
+    "context_recall": {
+      "n_pairs": 16,
+      "baseline_mean": 0.8125,
+      "candidate_mean": 0.75,
+      "mean_delta": -0.0625
+    },
+    "factual_correctness": {
+      "n_pairs": 16,
+      "baseline_mean": 0.6656,
+      "candidate_mean": 0.7137,
+      "mean_delta": 0.0481
+    },
+    "faithfulness": {
+      "n_pairs": 16,
+      "baseline_mean": 0.9688,
+      "candidate_mean": 0.9024,
+      "mean_delta": -0.0663
+    },
+    "required_fact_coverage": {
+      "n_pairs": 16,
+      "baseline_mean": 0.8396,
+      "candidate_mean": 0.7125,
+      "mean_delta": -0.1271
+    }
+  },
+  "operations": {
+    "latency_excluding_throttle_ms": {
+      "n_pairs": 16,
+      "baseline_mean": 6045,
+      "candidate_mean": 13279.06
+    },
+    "cloud_tokens": {
+      "n_pairs": 16,
+      "baseline_mean": 2032.31,
+      "candidate_mean": 6204.69
+    },
+    "cloud_requests": {
+      "n_pairs": 16,
+      "baseline_mean": 1.06,
+      "candidate_mean": 3.06
+    }
+  }
+}

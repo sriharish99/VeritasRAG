@@ -1,0 +1,44 @@
+# Version control
+.git
+.gitignore
+
+# Python cache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment files (injected at runtime via env_file / -e)
+.env
+.env.*
+!.env.example
+
+# Runtime-generated data (all mounted as volumes at runtime)
+data/bm25_index.pkl
+data/veritasrag.db
+logs/
+qdrant_storage/
+
+# Test and evaluation (not needed inside the container)
+tests/
+.pytest_cache/
+pytest.ini
+evaluation/
+
+# Dev/planning docs
+DECISIONS.md
+*.html
+memory/
+
+# OS artifacts
+.DS_Store
+Thumbs.db

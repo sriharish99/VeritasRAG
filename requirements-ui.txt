@@ -1,0 +1,5 @@
+# Direct UI imports; pins match requirements.txt.
+altair==6.3.0
+pandas==2.3.3
+requests==2.34.2
+streamlit==1.60.0
