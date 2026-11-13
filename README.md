@@ -10,6 +10,17 @@ The application handles the work around answering a question as well: keeping in
 
 [Watch the VeritasRAG demo video](https://youtu.be/VETrYkq48xU)
 
+## Why VeritasRAG?
+
+Uploading a PDF to a capable LLM works well for occasional questions. A reusable policy assistant needs to address several additional challenges:
+
+- **Context limits:** The complete corpus shares a finite context window with the question, conversation and generated answer. As the collection grows, supplying everything becomes impractical. VeritasRAG retrieves relevant passages and fits them within an explicit evidence budget.
+- **Cost and latency:** Repeatedly sending complete documents consumes input tokens, including unrelated content. Focused retrieval reduces that input; semantic caching and local/cloud routing can also avoid cloud generation calls.
+- **Changing policies:** Fine-tuning requires preparing training examples, training and validating a model, with further work when its learned information becomes outdated. It can improve behavior, but does not automatically provide current facts or reliable citations. VeritasRAG updates indexed policy content without retraining the answer model.
+- **Traceability and quality:** A large context window alone does not guarantee that an answer uses the correct clause or preserves its exceptions. VeritasRAG provides document, section and page references, request-level evidence inspection, and evaluation of grounding, correctness and completeness.
+
+Retrieval does not eliminate hallucinations. The project combines evidence-focused generation, citation checks and offline evaluation to make answer quality measurable.
+
 ## What you can do
 
 - Upload PDF, HTML or text policies, track ingestion jobs, and replace or delete documents.
